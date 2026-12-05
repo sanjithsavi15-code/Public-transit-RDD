@@ -1,0 +1,22 @@
+# Data directories (keep .gitkeep)
+data/raw/*
+!data/raw/.gitkeep
+data/cleaned/*
+!data/cleaned/.gitkeep
+data/quarantine/*
+!data/quarantine/.gitkeep
+
+# Logs & Spark artifacts
+logs/
+*.log
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Python environments & cache
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/

@@ -1,0 +1,30 @@
+spark:
+  app_name: "PublicTransitRDDPipeline"
+  master: "local[1]"
+  executor_memory: "2g"
+  driver_memory: "2g"
+  num_partitions: 2
+
+paths:
+  raw_data: "data/raw"
+  sample_data: "data/sample"
+  cleaned_output: "data/cleaned"
+  quarantine_output: "data/quarantine"
+  metrics_output: "data/metrics/latest_run.json"
+
+validation:
+  expected_columns: 9
+  gps_bounds:
+    min_lat: 12.80
+    max_lat: 13.20
+    min_lon: 77.40
+    max_lon: 77.80
+  fare_limits:
+    min_fare: 0.0
+    max_fare: 500.0
+  passenger_limits:
+    min_passengers: 0
+    max_passengers: 150
+  delay_thresholds:
+    min_delay: -10.0
+    max_delay: 180.0

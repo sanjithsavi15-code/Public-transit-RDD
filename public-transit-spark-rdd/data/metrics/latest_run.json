@@ -1,0 +1,3922 @@
+{
+  "run_timestamp": "2026-12-04T02:56:43.296896+00:00",
+  "input_file": "C:\\Users\\sanji\\Documents\\Public transit RDD\\public-transit-spark-rdd\\data\\raw\\transit_raw.csv",
+  "execution_time_seconds": 32.077,
+  "metrics": {
+    "total_records": 50000,
+    "valid_records": 42463,
+    "schema_errors": 1906,
+    "duplicates_removed": 1903,
+    "anomalies_filtered": 3728,
+    "quarantined_records": 5634,
+    "data_quality_score": 84.93
+  },
+  "route_aggregations": [
+    {
+      "route_id": "R-500",
+      "total_ridership": 225982,
+      "avg_delay_minutes": 11.39,
+      "total_revenue": 257116.7,
+      "trip_count": 5431
+    },
+    {
+      "route_id": "R-707",
+      "total_ridership": 224182,
+      "avg_delay_minutes": 11.57,
+      "total_revenue": 249846.62,
+      "trip_count": 5353
+    },
+    {
+      "route_id": "R-204",
+      "total_ridership": 223444,
+      "avg_delay_minutes": 11.25,
+      "total_revenue": 253621.48,
+      "trip_count": 5337
+    },
+    {
+      "route_id": "R-808",
+      "total_ridership": 220406,
+      "avg_delay_minutes": 11.36,
+      "total_revenue": 252448.96,
+      "trip_count": 5303
+    },
+    {
+      "route_id": "R-610",
+      "total_ridership": 219965,
+      "avg_delay_minutes": 11.34,
+      "total_revenue": 253705.27,
+      "trip_count": 5316
+    },
+    {
+      "route_id": "R-305",
+      "total_ridership": 219329,
+      "avg_delay_minutes": 11.33,
+      "total_revenue": 250337.27,
+      "trip_count": 5280
+    },
+    {
+      "route_id": "R-101",
+      "total_ridership": 217297,
+      "avg_delay_minutes": 11.44,
+      "total_revenue": 247848.15,
+      "trip_count": 5237
+    },
+    {
+      "route_id": "R-402",
+      "total_ridership": 216035,
+      "avg_delay_minutes": 11.22,
+      "total_revenue": 245549.1,
+      "trip_count": 5206
+    }
+  ],
+  "peak_hours": [
+    {
+      "hour": 0,
+      "hour_label": "00:00",
+      "total_passengers": 5351,
+      "avg_delay_minutes": 6.19,
+      "trip_count": 248
+    },
+    {
+      "hour": 1,
+      "hour_label": "01:00",
+      "total_passengers": 5819,
+      "avg_delay_minutes": 6.12,
+      "trip_count": 251
+    },
+    {
+      "hour": 2,
+      "hour_label": "02:00",
+      "total_passengers": 5264,
+      "avg_delay_minutes": 5.74,
+      "trip_count": 244
+    },
+    {
+      "hour": 3,
+      "hour_label": "03:00",
+      "total_passengers": 4603,
+      "avg_delay_minutes": 5.77,
+      "trip_count": 207
+    },
+    {
+      "hour": 4,
+      "hour_label": "04:00",
+      "total_passengers": 10387,
+      "avg_delay_minutes": 6.25,
+      "trip_count": 483
+    },
+    {
+      "hour": 5,
+      "hour_label": "05:00",
+      "total_passengers": 19638,
+      "avg_delay_minutes": 6.18,
+      "trip_count": 909
+    },
+    {
+      "hour": 6,
+      "hour_label": "06:00",
+      "total_passengers": 31207,
+      "avg_delay_minutes": 6.02,
+      "trip_count": 1409
+    },
+    {
+      "hour": 7,
+      "hour_label": "07:00",
+      "total_passengers": 132840,
+      "avg_delay_minutes": 14.98,
+      "trip_count": 2439
+    },
+    {
+      "hour": 8,
+      "hour_label": "08:00",
+      "total_passengers": 178304,
+      "avg_delay_minutes": 15.03,
+      "trip_count": 3220
+    },
+    {
+      "hour": 9,
+      "hour_label": "09:00",
+      "total_passengers": 200783,
+      "avg_delay_minutes": 14.93,
+      "trip_count": 3655
+    },
+    {
+      "hour": 10,
+      "hour_label": "10:00",
+      "total_passengers": 149298,
+      "avg_delay_minutes": 15.05,
+      "trip_count": 2714
+    },
+    {
+      "hour": 11,
+      "hour_label": "11:00",
+      "total_passengers": 38528,
+      "avg_delay_minutes": 6.21,
+      "trip_count": 1777
+    },
+    {
+      "hour": 12,
+      "hour_label": "12:00",
+      "total_passengers": 36801,
+      "avg_delay_minutes": 6.03,
+      "trip_count": 1674
+    },
+    {
+      "hour": 13,
+      "hour_label": "13:00",
+      "total_passengers": 36134,
+      "avg_delay_minutes": 6.01,
+      "trip_count": 1684
+    },
+    {
+      "hour": 14,
+      "hour_label": "14:00",
+      "total_passengers": 33214,
+      "avg_delay_minutes": 6.03,
+      "trip_count": 1515
+    },
+    {
+      "hour": 15,
+      "hour_label": "15:00",
+      "total_passengers": 35426,
+      "avg_delay_minutes": 5.99,
+      "trip_count": 1622
+    },
+    {
+      "hour": 16,
+      "hour_label": "16:00",
+      "total_passengers": 46746,
+      "avg_delay_minutes": 5.92,
+      "trip_count": 2104
+    },
+    {
+      "hour": 17,
+      "hour_label": "17:00",
+      "total_passengers": 175187,
+      "avg_delay_minutes": 14.73,
+      "trip_count": 3199
+    },
+    {
+      "hour": 18,
+      "hour_label": "18:00",
+      "total_passengers": 215463,
+      "avg_delay_minutes": 14.88,
+      "trip_count": 3908
+    },
+    {
+      "hour": 19,
+      "hour_label": "19:00",
+      "total_passengers": 194907,
+      "avg_delay_minutes": 15.18,
+      "trip_count": 3519
+    },
+    {
+      "hour": 20,
+      "hour_label": "20:00",
+      "total_passengers": 143955,
+      "avg_delay_minutes": 15.12,
+      "trip_count": 2621
+    },
+    {
+      "hour": 21,
+      "hour_label": "21:00",
+      "total_passengers": 36053,
+      "avg_delay_minutes": 6.03,
+      "trip_count": 1662
+    },
+    {
+      "hour": 22,
+      "hour_label": "22:00",
+      "total_passengers": 19648,
+      "avg_delay_minutes": 6.09,
+      "trip_count": 905
+    },
+    {
+      "hour": 23,
+      "hour_label": "23:00",
+      "total_passengers": 11084,
+      "avg_delay_minutes": 6.0,
+      "trip_count": 494
+    }
+  ],
+  "samples": {
+    "cleaned": [
+      {
+        "trip_id": "TRP-0000002",
+        "route_id": "R-101",
+        "stop_id": "S-018",
+        "timestamp": "2026-11-25 08:41:44",
+        "latitude": 12.975195,
+        "longitude": 77.572235,
+        "passenger_count": 62,
+        "fare_amount": 30.86,
+        "delay_minutes": 24.6
+      },
+      {
+        "trip_id": "TRP-0000003",
+        "route_id": "R-305",
+        "stop_id": "S-023",
+        "timestamp": "2026-11-25 12:17:09",
+        "latitude": 13.013025,
+        "longitude": 77.61808,
+        "passenger_count": 10,
+        "fare_amount": 16.96,
+        "delay_minutes": 1.2
+      },
+      {
+        "trip_id": "TRP-0000005",
+        "route_id": "R-610",
+        "stop_id": "S-019",
+        "timestamp": "2026-11-25 08:04:02",
+        "latitude": 13.011101,
+        "longitude": 77.574845,
+        "passenger_count": 30,
+        "fare_amount": 74.15,
+        "delay_minutes": 24.5
+      },
+      {
+        "trip_id": "TRP-0000006",
+        "route_id": "R-808",
+        "stop_id": "S-021",
+        "timestamp": "2026-11-25 19:10:23",
+        "latitude": 13.000422,
+        "longitude": 77.663614,
+        "passenger_count": 69,
+        "fare_amount": 80.25,
+        "delay_minutes": 18.8
+      },
+      {
+        "trip_id": "TRP-0000007",
+        "route_id": "R-305",
+        "stop_id": "S-018",
+        "timestamp": "2026-11-25 18:10:29",
+        "latitude": 13.026156,
+        "longitude": 77.636162,
+        "passenger_count": 65,
+        "fare_amount": 61.61,
+        "delay_minutes": 7.7
+      },
+      {
+        "trip_id": "TRP-0000008",
+        "route_id": "R-101",
+        "stop_id": "S-008",
+        "timestamp": "2026-11-25 19:51:20",
+        "latitude": 12.963693,
+        "longitude": 77.559895,
+        "passenger_count": 83,
+        "fare_amount": 80.72,
+        "delay_minutes": 24.8
+      },
+      {
+        "trip_id": "TRP-0000011",
+        "route_id": "R-707",
+        "stop_id": "S-020",
+        "timestamp": "2026-11-25 06:24:38",
+        "latitude": 12.93869,
+        "longitude": 77.582329,
+        "passenger_count": 39,
+        "fare_amount": 74.56,
+        "delay_minutes": 0.1
+      },
+      {
+        "trip_id": "TRP-0000013",
+        "route_id": "R-305",
+        "stop_id": "S-017",
+        "timestamp": "2026-11-25 20:55:40",
+        "latitude": 13.019676,
+        "longitude": 77.608116,
+        "passenger_count": 63,
+        "fare_amount": 24.92,
+        "delay_minutes": 11.7
+      },
+      {
+        "trip_id": "TRP-0000014",
+        "route_id": "R-101",
+        "stop_id": "S-020",
+        "timestamp": "2026-11-25 10:01:07",
+        "latitude": 13.005928,
+        "longitude": 77.624898,
+        "passenger_count": 78,
+        "fare_amount": 70.51,
+        "delay_minutes": 8.2
+      },
+      {
+        "trip_id": "TRP-0000016",
+        "route_id": "R-500",
+        "stop_id": "S-017",
+        "timestamp": "2026-11-25 20:27:13",
+        "latitude": 13.004113,
+        "longitude": 77.770321,
+        "passenger_count": 69,
+        "fare_amount": 25.09,
+        "delay_minutes": 10.1
+      },
+      {
+        "trip_id": "TRP-0000020",
+        "route_id": "R-707",
+        "stop_id": "S-014",
+        "timestamp": "2026-11-25 13:46:03",
+        "latitude": 12.912869,
+        "longitude": 77.618733,
+        "passenger_count": 10,
+        "fare_amount": 14.55,
+        "delay_minutes": 8.7
+      },
+      {
+        "trip_id": "TRP-0000021",
+        "route_id": "R-204",
+        "stop_id": "S-008",
+        "timestamp": "2026-11-25 08:34:28",
+        "latitude": 12.906415,
+        "longitude": 77.599179,
+        "passenger_count": 54,
+        "fare_amount": 28.74,
+        "delay_minutes": 26.0
+      },
+      {
+        "trip_id": "TRP-0000022",
+        "route_id": "R-204",
+        "stop_id": "S-002",
+        "timestamp": "2026-11-25 17:34:53",
+        "latitude": 12.896381,
+        "longitude": 77.591961,
+        "passenger_count": 73,
+        "fare_amount": 73.65,
+        "delay_minutes": 6.3
+      },
+      {
+        "trip_id": "TRP-0000023",
+        "route_id": "R-402",
+        "stop_id": "S-028",
+        "timestamp": "2026-11-25 11:03:10",
+        "latitude": 12.904418,
+        "longitude": 77.680025,
+        "passenger_count": 20,
+        "fare_amount": 79.49,
+        "delay_minutes": 9.4
+      },
+      {
+        "trip_id": "TRP-0000024",
+        "route_id": "R-808",
+        "stop_id": "S-005",
+        "timestamp": "2026-11-25 08:13:03",
+        "latitude": 13.018334,
+        "longitude": 77.653376,
+        "passenger_count": 72,
+        "fare_amount": 33.52,
+        "delay_minutes": 3.3
+      },
+      {
+        "trip_id": "TRP-0000028",
+        "route_id": "R-204",
+        "stop_id": "S-003",
+        "timestamp": "2026-11-25 15:32:16",
+        "latitude": 12.905797,
+        "longitude": 77.612421,
+        "passenger_count": 8,
+        "fare_amount": 75.95,
+        "delay_minutes": 4.4
+      },
+      {
+        "trip_id": "TRP-0000029",
+        "route_id": "R-500",
+        "stop_id": "S-020",
+        "timestamp": "2026-11-25 22:51:41",
+        "latitude": 12.972115,
+        "longitude": 77.763329,
+        "passenger_count": 39,
+        "fare_amount": 32.45,
+        "delay_minutes": 8.0
+      },
+      {
+        "trip_id": "TRP-0000033",
+        "route_id": "R-305",
+        "stop_id": "S-018",
+        "timestamp": "2026-11-25 05:23:37",
+        "latitude": 13.040002,
+        "longitude": 77.591383,
+        "passenger_count": 6,
+        "fare_amount": 33.12,
+        "delay_minutes": 10.8
+      },
+      {
+        "trip_id": "TRP-0000034",
+        "route_id": "R-101",
+        "stop_id": "S-029",
+        "timestamp": "2026-11-25 10:43:15",
+        "latitude": 12.984955,
+        "longitude": 77.582894,
+        "passenger_count": 60,
+        "fare_amount": 76.31,
+        "delay_minutes": 12.6
+      },
+      {
+        "trip_id": "TRP-0000036",
+        "route_id": "R-707",
+        "stop_id": "S-026",
+        "timestamp": "2026-11-25 17:47:51",
+        "latitude": 12.878853,
+        "longitude": 77.552736,
+        "passenger_count": 69,
+        "fare_amount": 18.11,
+        "delay_minutes": 24.7
+      },
+      {
+        "trip_id": "TRP-0000037",
+        "route_id": "R-402",
+        "stop_id": "S-007",
+        "timestamp": "2026-11-25 19:29:22",
+        "latitude": 12.898515,
+        "longitude": 77.664828,
+        "passenger_count": 39,
+        "fare_amount": 26.72,
+        "delay_minutes": 19.2
+      },
+      {
+        "trip_id": "TRP-0000038",
+        "route_id": "R-500",
+        "stop_id": "S-028",
+        "timestamp": "2026-11-25 06:49:17",
+        "latitude": 12.957892,
+        "longitude": 77.750652,
+        "passenger_count": 38,
+        "fare_amount": 34.84,
+        "delay_minutes": 0.3
+      },
+      {
+        "trip_id": "TRP-0000039",
+        "route_id": "R-500",
+        "stop_id": "S-006",
+        "timestamp": "2026-11-25 16:16:02",
+        "latitude": 12.938472,
+        "longitude": 77.744665,
+        "passenger_count": 24,
+        "fare_amount": 42.73,
+        "delay_minutes": 11.8
+      },
+      {
+        "trip_id": "TRP-0000042",
+        "route_id": "R-204",
+        "stop_id": "S-024",
+        "timestamp": "2026-11-25 20:32:19",
+        "latitude": 12.948551,
+        "longitude": 77.610595,
+        "passenger_count": 69,
+        "fare_amount": 32.17,
+        "delay_minutes": 5.3
+      },
+      {
+        "trip_id": "TRP-0000043",
+        "route_id": "R-707",
+        "stop_id": "S-022",
+        "timestamp": "2026-11-25 18:11:39",
+        "latitude": 12.904528,
+        "longitude": 77.572486,
+        "passenger_count": 78,
+        "fare_amount": 10.03,
+        "delay_minutes": 9.5
+      },
+      {
+        "trip_id": "TRP-0000046",
+        "route_id": "R-204",
+        "stop_id": "S-015",
+        "timestamp": "2026-11-25 11:40:36",
+        "latitude": 12.910755,
+        "longitude": 77.640208,
+        "passenger_count": 35,
+        "fare_amount": 39.97,
+        "delay_minutes": 1.8
+      },
+      {
+        "trip_id": "TRP-0000047",
+        "route_id": "R-204",
+        "stop_id": "S-025",
+        "timestamp": "2026-11-25 12:11:51",
+        "latitude": 12.971837,
+        "longitude": 77.625937,
+        "passenger_count": 7,
+        "fare_amount": 51.81,
+        "delay_minutes": 11.0
+      },
+      {
+        "trip_id": "TRP-0000050",
+        "route_id": "R-808",
+        "stop_id": "S-015",
+        "timestamp": "2026-11-25 09:15:53",
+        "latitude": 13.023013,
+        "longitude": 77.671265,
+        "passenger_count": 58,
+        "fare_amount": 46.34,
+        "delay_minutes": 8.2
+      },
+      {
+        "trip_id": "TRP-0000052",
+        "route_id": "R-707",
+        "stop_id": "S-014",
+        "timestamp": "2026-11-25 10:29:26",
+        "latitude": 12.863981,
+        "longitude": 77.606631,
+        "passenger_count": 49,
+        "fare_amount": 77.86,
+        "delay_minutes": 17.2
+      },
+      {
+        "trip_id": "TRP-0000054",
+        "route_id": "R-402",
+        "stop_id": "S-016",
+        "timestamp": "2026-11-25 08:27:31",
+        "latitude": 12.876422,
+        "longitude": 77.62809,
+        "passenger_count": 68,
+        "fare_amount": 69.86,
+        "delay_minutes": 20.8
+      },
+      {
+        "trip_id": "TRP-0000055",
+        "route_id": "R-305",
+        "stop_id": "S-020",
+        "timestamp": "2026-11-25 15:58:25",
+        "latitude": 13.043151,
+        "longitude": 77.61004,
+        "passenger_count": 9,
+        "fare_amount": 58.21,
+        "delay_minutes": 1.6
+      },
+      {
+        "trip_id": "TRP-0000056",
+        "route_id": "R-101",
+        "stop_id": "S-009",
+        "timestamp": "2026-11-25 11:13:29",
+        "latitude": 12.957748,
+        "longitude": 77.615498,
+        "passenger_count": 28,
+        "fare_amount": 30.87,
+        "delay_minutes": 11.4
+      },
+      {
+        "trip_id": "TRP-0000057",
+        "route_id": "R-204",
+        "stop_id": "S-016",
+        "timestamp": "2026-11-25 03:34:03",
+        "latitude": 12.975193,
+        "longitude": 77.612497,
+        "passenger_count": 8,
+        "fare_amount": 68.59,
+        "delay_minutes": 7.8
+      },
+      {
+        "trip_id": "TRP-0000058",
+        "route_id": "R-402",
+        "stop_id": "S-007",
+        "timestamp": "2026-11-25 19:39:09",
+        "latitude": 12.893184,
+        "longitude": 77.639085,
+        "passenger_count": 32,
+        "fare_amount": 52.3,
+        "delay_minutes": 7.7
+      },
+      {
+        "trip_id": "TRP-0000059",
+        "route_id": "R-610",
+        "stop_id": "S-006",
+        "timestamp": "2026-11-25 16:47:45",
+        "latitude": 12.967363,
+        "longitude": 77.578544,
+        "passenger_count": 23,
+        "fare_amount": 18.11,
+        "delay_minutes": 0.3
+      },
+      {
+        "trip_id": "TRP-0000060",
+        "route_id": "R-707",
+        "stop_id": "S-013",
+        "timestamp": "2026-11-25 21:12:04",
+        "latitude": 12.906368,
+        "longitude": 77.606446,
+        "passenger_count": 19,
+        "fare_amount": 17.64,
+        "delay_minutes": 9.3
+      },
+      {
+        "trip_id": "TRP-0000070",
+        "route_id": "R-500",
+        "stop_id": "S-023",
+        "timestamp": "2026-11-25 21:40:55",
+        "latitude": 12.990023,
+        "longitude": 77.718107,
+        "passenger_count": 4,
+        "fare_amount": 53.05,
+        "delay_minutes": 5.6
+      },
+      {
+        "trip_id": "TRP-0000071",
+        "route_id": "R-305",
+        "stop_id": "S-002",
+        "timestamp": "2026-11-25 09:55:30",
+        "latitude": 13.004927,
+        "longitude": 77.562227,
+        "passenger_count": 56,
+        "fare_amount": 15.56,
+        "delay_minutes": 18.4
+      },
+      {
+        "trip_id": "TRP-0000075",
+        "route_id": "R-101",
+        "stop_id": "S-020",
+        "timestamp": "2026-11-25 21:06:48",
+        "latitude": 12.948223,
+        "longitude": 77.571482,
+        "passenger_count": 9,
+        "fare_amount": 21.78,
+        "delay_minutes": 2.1
+      },
+      {
+        "trip_id": "TRP-0000077",
+        "route_id": "R-402",
+        "stop_id": "S-014",
+        "timestamp": "2026-11-25 07:14:41",
+        "latitude": 12.886019,
+        "longitude": 77.622451,
+        "passenger_count": 34,
+        "fare_amount": 15.36,
+        "delay_minutes": 6.3
+      },
+      {
+        "trip_id": "TRP-0000078",
+        "route_id": "R-500",
+        "stop_id": "S-015",
+        "timestamp": "2026-11-25 07:44:19",
+        "latitude": 12.985779,
+        "longitude": 77.785314,
+        "passenger_count": 57,
+        "fare_amount": 50.5,
+        "delay_minutes": 13.4
+      },
+      {
+        "trip_id": "TRP-0000082",
+        "route_id": "R-101",
+        "stop_id": "S-015",
+        "timestamp": "2026-11-25 06:16:20",
+        "latitude": 12.940874,
+        "longitude": 77.616404,
+        "passenger_count": 36,
+        "fare_amount": 71.87,
+        "delay_minutes": 0.0
+      },
+      {
+        "trip_id": "TRP-0000083",
+        "route_id": "R-808",
+        "stop_id": "S-014",
+        "timestamp": "2026-11-25 05:33:23",
+        "latitude": 13.021811,
+        "longitude": 77.649879,
+        "passenger_count": 32,
+        "fare_amount": 67.0,
+        "delay_minutes": 2.4
+      },
+      {
+        "trip_id": "TRP-0000084",
+        "route_id": "R-500",
+        "stop_id": "S-015",
+        "timestamp": "2026-11-25 20:31:07",
+        "latitude": 12.93211,
+        "longitude": 77.760302,
+        "passenger_count": 76,
+        "fare_amount": 27.95,
+        "delay_minutes": 6.1
+      },
+      {
+        "trip_id": "TRP-0000085",
+        "route_id": "R-707",
+        "stop_id": "S-003",
+        "timestamp": "2026-11-25 08:53:58",
+        "latitude": 12.868077,
+        "longitude": 77.615765,
+        "passenger_count": 66,
+        "fare_amount": 72.41,
+        "delay_minutes": 15.0
+      },
+      {
+        "trip_id": "TRP-0000086",
+        "route_id": "R-500",
+        "stop_id": "S-014",
+        "timestamp": "2026-11-25 19:30:15",
+        "latitude": 12.966343,
+        "longitude": 77.721471,
+        "passenger_count": 37,
+        "fare_amount": 79.14,
+        "delay_minutes": 15.2
+      },
+      {
+        "trip_id": "TRP-0000096",
+        "route_id": "R-101",
+        "stop_id": "S-029",
+        "timestamp": "2026-11-25 19:57:18",
+        "latitude": 12.985809,
+        "longitude": 77.567238,
+        "passenger_count": 53,
+        "fare_amount": 80.89,
+        "delay_minutes": 27.7
+      },
+      {
+        "trip_id": "TRP-0000098",
+        "route_id": "R-500",
+        "stop_id": "S-023",
+        "timestamp": "2026-11-25 09:53:42",
+        "latitude": 12.961464,
+        "longitude": 77.710548,
+        "passenger_count": 80,
+        "fare_amount": 61.43,
+        "delay_minutes": 21.4
+      },
+      {
+        "trip_id": "TRP-0000102",
+        "route_id": "R-204",
+        "stop_id": "S-005",
+        "timestamp": "2026-11-25 18:14:55",
+        "latitude": 12.949306,
+        "longitude": 77.638452,
+        "passenger_count": 50,
+        "fare_amount": 82.55,
+        "delay_minutes": 22.9
+      },
+      {
+        "trip_id": "TRP-0000105",
+        "route_id": "R-808",
+        "stop_id": "S-030",
+        "timestamp": "2026-11-25 18:41:26",
+        "latitude": 12.981334,
+        "longitude": 77.613628,
+        "passenger_count": 27,
+        "fare_amount": 32.83,
+        "delay_minutes": 14.8
+      },
+      {
+        "trip_id": "TRP-0000107",
+        "route_id": "R-707",
+        "stop_id": "S-019",
+        "timestamp": "2026-11-25 18:09:56",
+        "latitude": 12.892191,
+        "longitude": 77.547922,
+        "passenger_count": 56,
+        "fare_amount": 56.17,
+        "delay_minutes": 26.4
+      },
+      {
+        "trip_id": "TRP-0000108",
+        "route_id": "R-610",
+        "stop_id": "S-007",
+        "timestamp": "2026-11-25 12:15:54",
+        "latitude": 12.987215,
+        "longitude": 77.591474,
+        "passenger_count": 27,
+        "fare_amount": 50.83,
+        "delay_minutes": 11.7
+      },
+      {
+        "trip_id": "TRP-0000113",
+        "route_id": "R-305",
+        "stop_id": "S-009",
+        "timestamp": "2026-11-25 05:47:26",
+        "latitude": 13.037887,
+        "longitude": 77.616653,
+        "passenger_count": 34,
+        "fare_amount": 43.62,
+        "delay_minutes": 4.3
+      },
+      {
+        "trip_id": "TRP-0000114",
+        "route_id": "R-808",
+        "stop_id": "S-017",
+        "timestamp": "2026-11-25 08:39:02",
+        "latitude": 13.030179,
+        "longitude": 77.6827,
+        "passenger_count": 67,
+        "fare_amount": 49.11,
+        "delay_minutes": 13.9
+      },
+      {
+        "trip_id": "TRP-0000115",
+        "route_id": "R-101",
+        "stop_id": "S-016",
+        "timestamp": "2026-11-25 19:27:43",
+        "latitude": 12.940237,
+        "longitude": 77.611592,
+        "passenger_count": 53,
+        "fare_amount": 15.51,
+        "delay_minutes": 4.1
+      },
+      {
+        "trip_id": "TRP-0000118",
+        "route_id": "R-707",
+        "stop_id": "S-011",
+        "timestamp": "2026-11-25 19:25:26",
+        "latitude": 12.917369,
+        "longitude": 77.565004,
+        "passenger_count": 45,
+        "fare_amount": 59.88,
+        "delay_minutes": 11.7
+      },
+      {
+        "trip_id": "TRP-0000119",
+        "route_id": "R-808",
+        "stop_id": "S-003",
+        "timestamp": "2026-11-25 07:05:05",
+        "latitude": 13.00655,
+        "longitude": 77.669567,
+        "passenger_count": 48,
+        "fare_amount": 70.88,
+        "delay_minutes": 16.5
+      },
+      {
+        "trip_id": "TRP-0000120",
+        "route_id": "R-610",
+        "stop_id": "S-022",
+        "timestamp": "2026-11-25 07:22:55",
+        "latitude": 13.011427,
+        "longitude": 77.573023,
+        "passenger_count": 80,
+        "fare_amount": 78.69,
+        "delay_minutes": 3.3
+      },
+      {
+        "trip_id": "TRP-0000126",
+        "route_id": "R-204",
+        "stop_id": "S-010",
+        "timestamp": "2026-11-25 17:37:31",
+        "latitude": 12.937355,
+        "longitude": 77.609174,
+        "passenger_count": 39,
+        "fare_amount": 39.64,
+        "delay_minutes": 17.6
+      },
+      {
+        "trip_id": "TRP-0000143",
+        "route_id": "R-402",
+        "stop_id": "S-015",
+        "timestamp": "2026-11-25 16:48:47",
+        "latitude": 12.936804,
+        "longitude": 77.61992,
+        "passenger_count": 19,
+        "fare_amount": 33.21,
+        "delay_minutes": 9.7
+      },
+      {
+        "trip_id": "TRP-0000146",
+        "route_id": "R-204",
+        "stop_id": "S-010",
+        "timestamp": "2026-11-25 06:10:17",
+        "latitude": 12.931146,
+        "longitude": 77.625568,
+        "passenger_count": 31,
+        "fare_amount": 16.88,
+        "delay_minutes": 10.9
+      },
+      {
+        "trip_id": "TRP-0000153",
+        "route_id": "R-101",
+        "stop_id": "S-013",
+        "timestamp": "2026-11-25 20:02:40",
+        "latitude": 12.962551,
+        "longitude": 77.584464,
+        "passenger_count": 72,
+        "fare_amount": 11.22,
+        "delay_minutes": 22.5
+      },
+      {
+        "trip_id": "TRP-0000157",
+        "route_id": "R-101",
+        "stop_id": "S-028",
+        "timestamp": "2026-11-25 17:17:07",
+        "latitude": 12.995547,
+        "longitude": 77.589556,
+        "passenger_count": 50,
+        "fare_amount": 65.75,
+        "delay_minutes": 25.3
+      },
+      {
+        "trip_id": "TRP-0000162",
+        "route_id": "R-610",
+        "stop_id": "S-012",
+        "timestamp": "2026-11-25 11:36:02",
+        "latitude": 13.006608,
+        "longitude": 77.567325,
+        "passenger_count": 27,
+        "fare_amount": 37.9,
+        "delay_minutes": 9.2
+      },
+      {
+        "trip_id": "TRP-0000163",
+        "route_id": "R-610",
+        "stop_id": "S-013",
+        "timestamp": "2026-11-25 10:17:15",
+        "latitude": 13.035042,
+        "longitude": 77.515073,
+        "passenger_count": 36,
+        "fare_amount": 47.43,
+        "delay_minutes": 12.1
+      },
+      {
+        "trip_id": "TRP-0000164",
+        "route_id": "R-500",
+        "stop_id": "S-025",
+        "timestamp": "2026-11-25 09:28:13",
+        "latitude": 13.009509,
+        "longitude": 77.732746,
+        "passenger_count": 83,
+        "fare_amount": 84.9,
+        "delay_minutes": 7.2
+      },
+      {
+        "trip_id": "TRP-0000167",
+        "route_id": "R-305",
+        "stop_id": "S-008",
+        "timestamp": "2026-11-25 19:01:23",
+        "latitude": 13.040122,
+        "longitude": 77.586513,
+        "passenger_count": 76,
+        "fare_amount": 83.73,
+        "delay_minutes": 5.4
+      },
+      {
+        "trip_id": "TRP-0000171",
+        "route_id": "R-500",
+        "stop_id": "S-028",
+        "timestamp": "2026-11-25 06:12:40",
+        "latitude": 13.006308,
+        "longitude": 77.731856,
+        "passenger_count": 23,
+        "fare_amount": 56.08,
+        "delay_minutes": 1.1
+      },
+      {
+        "trip_id": "TRP-0000175",
+        "route_id": "R-610",
+        "stop_id": "S-024",
+        "timestamp": "2026-11-25 22:22:25",
+        "latitude": 12.968661,
+        "longitude": 77.542643,
+        "passenger_count": 39,
+        "fare_amount": 17.96,
+        "delay_minutes": 2.9
+      },
+      {
+        "trip_id": "TRP-0000177",
+        "route_id": "R-305",
+        "stop_id": "S-016",
+        "timestamp": "2026-11-25 23:29:31",
+        "latitude": 13.066126,
+        "longitude": 77.59679,
+        "passenger_count": 9,
+        "fare_amount": 80.89,
+        "delay_minutes": 6.1
+      },
+      {
+        "trip_id": "TRP-0000181",
+        "route_id": "R-402",
+        "stop_id": "S-020",
+        "timestamp": "2026-11-25 14:32:02",
+        "latitude": 12.877724,
+        "longitude": 77.612163,
+        "passenger_count": 25,
+        "fare_amount": 70.3,
+        "delay_minutes": 6.2
+      },
+      {
+        "trip_id": "TRP-0000184",
+        "route_id": "R-500",
+        "stop_id": "S-016",
+        "timestamp": "2026-11-25 19:23:21",
+        "latitude": 12.983705,
+        "longitude": 77.788292,
+        "passenger_count": 62,
+        "fare_amount": 33.08,
+        "delay_minutes": 25.4
+      },
+      {
+        "trip_id": "TRP-0000185",
+        "route_id": "R-101",
+        "stop_id": "S-020",
+        "timestamp": "2026-11-25 13:41:50",
+        "latitude": 13.009365,
+        "longitude": 77.600878,
+        "passenger_count": 18,
+        "fare_amount": 64.11,
+        "delay_minutes": 7.0
+      },
+      {
+        "trip_id": "TRP-0000186",
+        "route_id": "R-707",
+        "stop_id": "S-005",
+        "timestamp": "2026-11-25 19:15:02",
+        "latitude": 12.904806,
+        "longitude": 77.596042,
+        "passenger_count": 37,
+        "fare_amount": 11.42,
+        "delay_minutes": 10.2
+      },
+      {
+        "trip_id": "TRP-0000188",
+        "route_id": "R-808",
+        "stop_id": "S-017",
+        "timestamp": "2026-11-25 11:11:29",
+        "latitude": 13.04497,
+        "longitude": 77.637386,
+        "passenger_count": 26,
+        "fare_amount": 60.69,
+        "delay_minutes": 10.4
+      },
+      {
+        "trip_id": "TRP-0000189",
+        "route_id": "R-500",
+        "stop_id": "S-020",
+        "timestamp": "2026-11-25 13:15:17",
+        "latitude": 12.974447,
+        "longitude": 77.727889,
+        "passenger_count": 23,
+        "fare_amount": 67.84,
+        "delay_minutes": 8.5
+      },
+      {
+        "trip_id": "TRP-0000193",
+        "route_id": "R-101",
+        "stop_id": "S-022",
+        "timestamp": "2026-11-25 20:14:40",
+        "latitude": 12.950227,
+        "longitude": 77.562616,
+        "passenger_count": 46,
+        "fare_amount": 63.8,
+        "delay_minutes": 4.6
+      },
+      {
+        "trip_id": "TRP-0000195",
+        "route_id": "R-610",
+        "stop_id": "S-010",
+        "timestamp": "2026-11-25 17:58:49",
+        "latitude": 12.965357,
+        "longitude": 77.558931,
+        "passenger_count": 59,
+        "fare_amount": 65.4,
+        "delay_minutes": 24.1
+      },
+      {
+        "trip_id": "TRP-0000198",
+        "route_id": "R-101",
+        "stop_id": "S-010",
+        "timestamp": "2026-11-25 16:06:59",
+        "latitude": 13.01024,
+        "longitude": 77.577365,
+        "passenger_count": 38,
+        "fare_amount": 49.32,
+        "delay_minutes": 10.7
+      },
+      {
+        "trip_id": "TRP-0000201",
+        "route_id": "R-305",
+        "stop_id": "S-016",
+        "timestamp": "2026-11-25 10:15:00",
+        "latitude": 13.016663,
+        "longitude": 77.575842,
+        "passenger_count": 73,
+        "fare_amount": 30.02,
+        "delay_minutes": 10.6
+      },
+      {
+        "trip_id": "TRP-0000206",
+        "route_id": "R-305",
+        "stop_id": "S-006",
+        "timestamp": "2026-11-25 10:33:28",
+        "latitude": 13.005099,
+        "longitude": 77.573432,
+        "passenger_count": 62,
+        "fare_amount": 46.66,
+        "delay_minutes": 25.4
+      },
+      {
+        "trip_id": "TRP-0000208",
+        "route_id": "R-101",
+        "stop_id": "S-024",
+        "timestamp": "2026-11-25 08:04:02",
+        "latitude": 12.965496,
+        "longitude": 77.610631,
+        "passenger_count": 59,
+        "fare_amount": 84.56,
+        "delay_minutes": 26.3
+      },
+      {
+        "trip_id": "TRP-0000213",
+        "route_id": "R-402",
+        "stop_id": "S-025",
+        "timestamp": "2026-11-25 19:03:08",
+        "latitude": 12.914412,
+        "longitude": 77.624341,
+        "passenger_count": 77,
+        "fare_amount": 78.73,
+        "delay_minutes": 17.0
+      },
+      {
+        "trip_id": "TRP-0000214",
+        "route_id": "R-610",
+        "stop_id": "S-008",
+        "timestamp": "2026-11-25 09:09:42",
+        "latitude": 12.9999,
+        "longitude": 77.546085,
+        "passenger_count": 42,
+        "fare_amount": 14.57,
+        "delay_minutes": 26.7
+      },
+      {
+        "trip_id": "TRP-0000215",
+        "route_id": "R-305",
+        "stop_id": "S-021",
+        "timestamp": "2026-11-25 17:35:31",
+        "latitude": 12.999551,
+        "longitude": 77.584553,
+        "passenger_count": 66,
+        "fare_amount": 60.35,
+        "delay_minutes": 22.4
+      },
+      {
+        "trip_id": "TRP-0000222",
+        "route_id": "R-204",
+        "stop_id": "S-026",
+        "timestamp": "2026-11-25 22:30:48",
+        "latitude": 12.962378,
+        "longitude": 77.657646,
+        "passenger_count": 27,
+        "fare_amount": 33.47,
+        "delay_minutes": 0.5
+      },
+      {
+        "trip_id": "TRP-0000223",
+        "route_id": "R-305",
+        "stop_id": "S-001",
+        "timestamp": "2026-11-25 09:59:37",
+        "latitude": 13.042131,
+        "longitude": 77.590406,
+        "passenger_count": 34,
+        "fare_amount": 24.71,
+        "delay_minutes": 8.0
+      },
+      {
+        "trip_id": "TRP-0000224",
+        "route_id": "R-402",
+        "stop_id": "S-016",
+        "timestamp": "2026-11-25 15:43:21",
+        "latitude": 12.894686,
+        "longitude": 77.666927,
+        "passenger_count": 35,
+        "fare_amount": 44.56,
+        "delay_minutes": 8.8
+      },
+      {
+        "trip_id": "TRP-0000228",
+        "route_id": "R-707",
+        "stop_id": "S-026",
+        "timestamp": "2026-11-25 21:11:06",
+        "latitude": 12.932444,
+        "longitude": 77.581951,
+        "passenger_count": 19,
+        "fare_amount": 24.39,
+        "delay_minutes": 6.3
+      },
+      {
+        "trip_id": "TRP-0000229",
+        "route_id": "R-500",
+        "stop_id": "S-026",
+        "timestamp": "2026-11-25 11:23:25",
+        "latitude": 12.96652,
+        "longitude": 77.729357,
+        "passenger_count": 18,
+        "fare_amount": 32.5,
+        "delay_minutes": 9.9
+      },
+      {
+        "trip_id": "TRP-0000234",
+        "route_id": "R-101",
+        "stop_id": "S-004",
+        "timestamp": "2026-11-25 12:53:04",
+        "latitude": 12.958847,
+        "longitude": 77.61612,
+        "passenger_count": 29,
+        "fare_amount": 82.67,
+        "delay_minutes": 3.9
+      },
+      {
+        "trip_id": "TRP-0000235",
+        "route_id": "R-808",
+        "stop_id": "S-016",
+        "timestamp": "2026-11-25 09:35:24",
+        "latitude": 13.006548,
+        "longitude": 77.664376,
+        "passenger_count": 67,
+        "fare_amount": 38.51,
+        "delay_minutes": 22.1
+      },
+      {
+        "trip_id": "TRP-0000241",
+        "route_id": "R-610",
+        "stop_id": "S-027",
+        "timestamp": "2026-11-25 17:51:55",
+        "latitude": 12.984563,
+        "longitude": 77.539779,
+        "passenger_count": 77,
+        "fare_amount": 71.77,
+        "delay_minutes": 18.9
+      },
+      {
+        "trip_id": "TRP-0000243",
+        "route_id": "R-808",
+        "stop_id": "S-019",
+        "timestamp": "2026-11-25 19:20:24",
+        "latitude": 12.994424,
+        "longitude": 77.672869,
+        "passenger_count": 48,
+        "fare_amount": 18.54,
+        "delay_minutes": 16.7
+      },
+      {
+        "trip_id": "TRP-0000249",
+        "route_id": "R-610",
+        "stop_id": "S-001",
+        "timestamp": "2026-11-25 13:18:26",
+        "latitude": 13.031844,
+        "longitude": 77.519868,
+        "passenger_count": 13,
+        "fare_amount": 36.12,
+        "delay_minutes": 4.1
+      },
+      {
+        "trip_id": "TRP-0000255",
+        "route_id": "R-610",
+        "stop_id": "S-020",
+        "timestamp": "2026-11-25 11:25:37",
+        "latitude": 12.967339,
+        "longitude": 77.541159,
+        "passenger_count": 33,
+        "fare_amount": 56.3,
+        "delay_minutes": 9.8
+      },
+      {
+        "trip_id": "TRP-0000258",
+        "route_id": "R-305",
+        "stop_id": "S-006",
+        "timestamp": "2026-11-25 10:28:39",
+        "latitude": 13.000089,
+        "longitude": 77.585723,
+        "passenger_count": 25,
+        "fare_amount": 46.35,
+        "delay_minutes": 7.1
+      },
+      {
+        "trip_id": "TRP-0000268",
+        "route_id": "R-707",
+        "stop_id": "S-007",
+        "timestamp": "2026-11-25 22:52:13",
+        "latitude": 12.898577,
+        "longitude": 77.565829,
+        "passenger_count": 22,
+        "fare_amount": 35.33,
+        "delay_minutes": 6.9
+      },
+      {
+        "trip_id": "TRP-0000270",
+        "route_id": "R-305",
+        "stop_id": "S-015",
+        "timestamp": "2026-11-25 13:27:12",
+        "latitude": 13.075456,
+        "longitude": 77.629753,
+        "passenger_count": 23,
+        "fare_amount": 21.92,
+        "delay_minutes": 11.2
+      },
+      {
+        "trip_id": "TRP-0000271",
+        "route_id": "R-610",
+        "stop_id": "S-009",
+        "timestamp": "2026-11-25 06:42:57",
+        "latitude": 13.010113,
+        "longitude": 77.517143,
+        "passenger_count": 23,
+        "fare_amount": 64.45,
+        "delay_minutes": 9.1
+      },
+      {
+        "trip_id": "TRP-0000273",
+        "route_id": "R-204",
+        "stop_id": "S-028",
+        "timestamp": "2026-11-25 12:08:30",
+        "latitude": 12.900866,
+        "longitude": 77.615146,
+        "passenger_count": 10,
+        "fare_amount": 17.74,
+        "delay_minutes": 4.4
+      },
+      {
+        "trip_id": "TRP-0000274",
+        "route_id": "R-707",
+        "stop_id": "S-025",
+        "timestamp": "2026-11-25 19:55:08",
+        "latitude": 12.910326,
+        "longitude": 77.594171,
+        "passenger_count": 29,
+        "fare_amount": 49.79,
+        "delay_minutes": 2.2
+      },
+      {
+        "trip_id": "TRP-0000282",
+        "route_id": "R-402",
+        "stop_id": "S-002",
+        "timestamp": "2026-11-25 09:59:27",
+        "latitude": 12.883379,
+        "longitude": 77.650184,
+        "passenger_count": 28,
+        "fare_amount": 33.2,
+        "delay_minutes": 21.3
+      },
+      {
+        "trip_id": "TRP-0000283",
+        "route_id": "R-204",
+        "stop_id": "S-001",
+        "timestamp": "2026-11-25 18:44:00",
+        "latitude": 12.908307,
+        "longitude": 77.660741,
+        "passenger_count": 58,
+        "fare_amount": 48.79,
+        "delay_minutes": 23.4
+      },
+      {
+        "trip_id": "TRP-0000284",
+        "route_id": "R-610",
+        "stop_id": "S-005",
+        "timestamp": "2026-11-25 18:55:17",
+        "latitude": 13.016835,
+        "longitude": 77.522445,
+        "passenger_count": 82,
+        "fare_amount": 12.2,
+        "delay_minutes": 23.0
+      },
+      {
+        "trip_id": "TRP-0000285",
+        "route_id": "R-204",
+        "stop_id": "S-009",
+        "timestamp": "2026-11-25 18:36:40",
+        "latitude": 12.901366,
+        "longitude": 77.620916,
+        "passenger_count": 48,
+        "fare_amount": 14.16,
+        "delay_minutes": 24.3
+      },
+      {
+        "trip_id": "TRP-0000286",
+        "route_id": "R-305",
+        "stop_id": "S-009",
+        "timestamp": "2026-11-25 18:57:36",
+        "latitude": 13.04973,
+        "longitude": 77.566227,
+        "passenger_count": 72,
+        "fare_amount": 48.16,
+        "delay_minutes": 3.1
+      },
+      {
+        "trip_id": "TRP-0000287",
+        "route_id": "R-402",
+        "stop_id": "S-002",
+        "timestamp": "2026-11-25 13:24:58",
+        "latitude": 12.886107,
+        "longitude": 77.675693,
+        "passenger_count": 6,
+        "fare_amount": 51.46,
+        "delay_minutes": 11.0
+      },
+      {
+        "trip_id": "TRP-0000290",
+        "route_id": "R-204",
+        "stop_id": "S-018",
+        "timestamp": "2026-11-25 13:23:12",
+        "latitude": 12.918528,
+        "longitude": 77.647261,
+        "passenger_count": 19,
+        "fare_amount": 44.79,
+        "delay_minutes": 7.1
+      },
+      {
+        "trip_id": "TRP-0000292",
+        "route_id": "R-101",
+        "stop_id": "S-011",
+        "timestamp": "2026-11-25 00:42:24",
+        "latitude": 12.99952,
+        "longitude": 77.612777,
+        "passenger_count": 10,
+        "fare_amount": 25.39,
+        "delay_minutes": 11.8
+      },
+      {
+        "trip_id": "TRP-0000293",
+        "route_id": "R-101",
+        "stop_id": "S-005",
+        "timestamp": "2026-11-25 18:05:02",
+        "latitude": 13.005302,
+        "longitude": 77.626383,
+        "passenger_count": 58,
+        "fare_amount": 40.98,
+        "delay_minutes": 25.3
+      },
+      {
+        "trip_id": "TRP-0000294",
+        "route_id": "R-204",
+        "stop_id": "S-019",
+        "timestamp": "2026-11-25 07:08:40",
+        "latitude": 12.960797,
+        "longitude": 77.590486,
+        "passenger_count": 61,
+        "fare_amount": 14.67,
+        "delay_minutes": 19.2
+      },
+      {
+        "trip_id": "TRP-0000297",
+        "route_id": "R-500",
+        "stop_id": "S-027",
+        "timestamp": "2026-11-25 18:38:02",
+        "latitude": 12.947002,
+        "longitude": 77.778426,
+        "passenger_count": 34,
+        "fare_amount": 16.84,
+        "delay_minutes": 8.5
+      },
+      {
+        "trip_id": "TRP-0000298",
+        "route_id": "R-101",
+        "stop_id": "S-022",
+        "timestamp": "2026-11-25 09:52:11",
+        "latitude": 12.934087,
+        "longitude": 77.586951,
+        "passenger_count": 53,
+        "fare_amount": 51.7,
+        "delay_minutes": 16.3
+      },
+      {
+        "trip_id": "TRP-0000300",
+        "route_id": "R-500",
+        "stop_id": "S-030",
+        "timestamp": "2026-11-25 19:01:04",
+        "latitude": 12.94562,
+        "longitude": 77.761579,
+        "passenger_count": 76,
+        "fare_amount": 19.66,
+        "delay_minutes": 25.5
+      },
+      {
+        "trip_id": "TRP-0000302",
+        "route_id": "R-610",
+        "stop_id": "S-007",
+        "timestamp": "2026-11-25 20:17:17",
+        "latitude": 12.993881,
+        "longitude": 77.524891,
+        "passenger_count": 64,
+        "fare_amount": 56.44,
+        "delay_minutes": 8.4
+      },
+      {
+        "trip_id": "TRP-0000303",
+        "route_id": "R-707",
+        "stop_id": "S-029",
+        "timestamp": "2026-11-25 15:03:05",
+        "latitude": 12.881382,
+        "longitude": 77.550979,
+        "passenger_count": 16,
+        "fare_amount": 58.2,
+        "delay_minutes": 9.6
+      },
+      {
+        "trip_id": "TRP-0000305",
+        "route_id": "R-101",
+        "stop_id": "S-011",
+        "timestamp": "2026-11-25 16:01:57",
+        "latitude": 12.996455,
+        "longitude": 77.577075,
+        "passenger_count": 34,
+        "fare_amount": 49.71,
+        "delay_minutes": 9.2
+      },
+      {
+        "trip_id": "TRP-0000307",
+        "route_id": "R-707",
+        "stop_id": "S-012",
+        "timestamp": "2026-11-25 21:54:11",
+        "latitude": 12.873088,
+        "longitude": 77.587402,
+        "passenger_count": 26,
+        "fare_amount": 78.55,
+        "delay_minutes": 0.3
+      },
+      {
+        "trip_id": "TRP-0000314",
+        "route_id": "R-402",
+        "stop_id": "S-022",
+        "timestamp": "2026-11-25 16:11:24",
+        "latitude": 12.898646,
+        "longitude": 77.65628,
+        "passenger_count": 12,
+        "fare_amount": 23.33,
+        "delay_minutes": 0.0
+      },
+      {
+        "trip_id": "TRP-0000320",
+        "route_id": "R-707",
+        "stop_id": "S-006",
+        "timestamp": "2026-11-25 18:35:57",
+        "latitude": 12.937243,
+        "longitude": 77.567036,
+        "passenger_count": 64,
+        "fare_amount": 76.99,
+        "delay_minutes": 20.3
+      },
+      {
+        "trip_id": "TRP-0000321",
+        "route_id": "R-305",
+        "stop_id": "S-020",
+        "timestamp": "2026-11-25 20:10:03",
+        "latitude": 13.003901,
+        "longitude": 77.573444,
+        "passenger_count": 37,
+        "fare_amount": 40.7,
+        "delay_minutes": 16.4
+      },
+      {
+        "trip_id": "TRP-0000324",
+        "route_id": "R-808",
+        "stop_id": "S-016",
+        "timestamp": "2026-11-25 20:16:05",
+        "latitude": 13.023349,
+        "longitude": 77.641002,
+        "passenger_count": 48,
+        "fare_amount": 76.41,
+        "delay_minutes": 11.6
+      },
+      {
+        "trip_id": "TRP-0000325",
+        "route_id": "R-500",
+        "stop_id": "S-015",
+        "timestamp": "2026-11-25 13:14:53",
+        "latitude": 12.951285,
+        "longitude": 77.714831,
+        "passenger_count": 10,
+        "fare_amount": 16.43,
+        "delay_minutes": 4.1
+      },
+      {
+        "trip_id": "TRP-0000326",
+        "route_id": "R-402",
+        "stop_id": "S-018",
+        "timestamp": "2026-11-25 06:24:52",
+        "latitude": 12.915907,
+        "longitude": 77.67845,
+        "passenger_count": 34,
+        "fare_amount": 52.95,
+        "delay_minutes": 2.8
+      },
+      {
+        "trip_id": "TRP-0000329",
+        "route_id": "R-204",
+        "stop_id": "S-003",
+        "timestamp": "2026-11-25 11:25:35",
+        "latitude": 12.92129,
+        "longitude": 77.606596,
+        "passenger_count": 33,
+        "fare_amount": 78.79,
+        "delay_minutes": 0.1
+      },
+      {
+        "trip_id": "TRP-0000330",
+        "route_id": "R-707",
+        "stop_id": "S-004",
+        "timestamp": "2026-11-25 11:09:36",
+        "latitude": 12.906035,
+        "longitude": 77.60067,
+        "passenger_count": 10,
+        "fare_amount": 79.37,
+        "delay_minutes": 6.8
+      },
+      {
+        "trip_id": "TRP-0000334",
+        "route_id": "R-707",
+        "stop_id": "S-020",
+        "timestamp": "2026-11-25 17:12:28",
+        "latitude": 12.875911,
+        "longitude": 77.605918,
+        "passenger_count": 72,
+        "fare_amount": 46.33,
+        "delay_minutes": 15.4
+      },
+      {
+        "trip_id": "TRP-0000339",
+        "route_id": "R-707",
+        "stop_id": "S-002",
+        "timestamp": "2026-11-25 08:36:49",
+        "latitude": 12.936193,
+        "longitude": 77.608569,
+        "passenger_count": 66,
+        "fare_amount": 26.88,
+        "delay_minutes": 7.4
+      },
+      {
+        "trip_id": "TRP-0000342",
+        "route_id": "R-707",
+        "stop_id": "S-019",
+        "timestamp": "2026-11-25 07:32:42",
+        "latitude": 12.936319,
+        "longitude": 77.60715,
+        "passenger_count": 60,
+        "fare_amount": 58.55,
+        "delay_minutes": 17.8
+      },
+      {
+        "trip_id": "TRP-0000343",
+        "route_id": "R-204",
+        "stop_id": "S-016",
+        "timestamp": "2026-11-25 06:17:40",
+        "latitude": 12.921211,
+        "longitude": 77.606651,
+        "passenger_count": 23,
+        "fare_amount": 24.13,
+        "delay_minutes": 6.2
+      },
+      {
+        "trip_id": "TRP-0000346",
+        "route_id": "R-808",
+        "stop_id": "S-030",
+        "timestamp": "2026-11-25 21:22:32",
+        "latitude": 12.996016,
+        "longitude": 77.623599,
+        "passenger_count": 39,
+        "fare_amount": 23.59,
+        "delay_minutes": 1.2
+      },
+      {
+        "trip_id": "TRP-0000348",
+        "route_id": "R-500",
+        "stop_id": "S-015",
+        "timestamp": "2026-11-25 19:30:03",
+        "latitude": 12.999111,
+        "longitude": 77.756586,
+        "passenger_count": 85,
+        "fare_amount": 56.55,
+        "delay_minutes": 14.3
+      },
+      {
+        "trip_id": "TRP-0000349",
+        "route_id": "R-204",
+        "stop_id": "S-028",
+        "timestamp": "2026-11-25 17:33:19",
+        "latitude": 12.928249,
+        "longitude": 77.654168,
+        "passenger_count": 34,
+        "fare_amount": 20.3,
+        "delay_minutes": 7.2
+      },
+      {
+        "trip_id": "TRP-0000352",
+        "route_id": "R-808",
+        "stop_id": "S-013",
+        "timestamp": "2026-11-25 00:34:12",
+        "latitude": 13.030453,
+        "longitude": 77.686005,
+        "passenger_count": 24,
+        "fare_amount": 66.76,
+        "delay_minutes": 6.4
+      },
+      {
+        "trip_id": "TRP-0000354",
+        "route_id": "R-808",
+        "stop_id": "S-024",
+        "timestamp": "2026-11-25 14:33:21",
+        "latitude": 13.006693,
+        "longitude": 77.664942,
+        "passenger_count": 12,
+        "fare_amount": 35.7,
+        "delay_minutes": 10.8
+      },
+      {
+        "trip_id": "TRP-0000355",
+        "route_id": "R-402",
+        "stop_id": "S-006",
+        "timestamp": "2026-11-25 21:58:51",
+        "latitude": 12.906371,
+        "longitude": 77.619473,
+        "passenger_count": 12,
+        "fare_amount": 25.84,
+        "delay_minutes": 0.3
+      },
+      {
+        "trip_id": "TRP-0000358",
+        "route_id": "R-101",
+        "stop_id": "S-010",
+        "timestamp": "2026-11-25 12:06:42",
+        "latitude": 12.973225,
+        "longitude": 77.604424,
+        "passenger_count": 12,
+        "fare_amount": 41.41,
+        "delay_minutes": 10.8
+      },
+      {
+        "trip_id": "TRP-0000361",
+        "route_id": "R-204",
+        "stop_id": "S-027",
+        "timestamp": "2026-11-25 16:31:09",
+        "latitude": 12.971156,
+        "longitude": 77.646862,
+        "passenger_count": 8,
+        "fare_amount": 64.27,
+        "delay_minutes": 1.2
+      },
+      {
+        "trip_id": "TRP-0000365",
+        "route_id": "R-707",
+        "stop_id": "S-023",
+        "timestamp": "2026-11-25 19:51:26",
+        "latitude": 12.910908,
+        "longitude": 77.603753,
+        "passenger_count": 32,
+        "fare_amount": 19.94,
+        "delay_minutes": 20.9
+      },
+      {
+        "trip_id": "TRP-0000366",
+        "route_id": "R-305",
+        "stop_id": "S-004",
+        "timestamp": "2026-11-25 12:37:30",
+        "latitude": 13.059981,
+        "longitude": 77.611271,
+        "passenger_count": 15,
+        "fare_amount": 55.85,
+        "delay_minutes": 9.3
+      },
+      {
+        "trip_id": "TRP-0000367",
+        "route_id": "R-305",
+        "stop_id": "S-016",
+        "timestamp": "2026-11-25 20:07:56",
+        "latitude": 13.028703,
+        "longitude": 77.560678,
+        "passenger_count": 41,
+        "fare_amount": 59.12,
+        "delay_minutes": 2.3
+      },
+      {
+        "trip_id": "TRP-0000369",
+        "route_id": "R-707",
+        "stop_id": "S-005",
+        "timestamp": "2026-11-25 19:35:57",
+        "latitude": 12.938023,
+        "longitude": 77.544365,
+        "passenger_count": 66,
+        "fare_amount": 80.08,
+        "delay_minutes": 15.1
+      },
+      {
+        "trip_id": "TRP-0000372",
+        "route_id": "R-101",
+        "stop_id": "S-004",
+        "timestamp": "2026-11-25 11:02:35",
+        "latitude": 12.975528,
+        "longitude": 77.620673,
+        "passenger_count": 23,
+        "fare_amount": 76.76,
+        "delay_minutes": 6.7
+      },
+      {
+        "trip_id": "TRP-0000375",
+        "route_id": "R-610",
+        "stop_id": "S-023",
+        "timestamp": "2026-11-25 07:57:10",
+        "latitude": 12.997594,
+        "longitude": 77.578747,
+        "passenger_count": 72,
+        "fare_amount": 64.12,
+        "delay_minutes": 4.8
+      },
+      {
+        "trip_id": "TRP-0000376",
+        "route_id": "R-402",
+        "stop_id": "S-004",
+        "timestamp": "2026-11-25 21:25:13",
+        "latitude": 12.910664,
+        "longitude": 77.663714,
+        "passenger_count": 25,
+        "fare_amount": 18.08,
+        "delay_minutes": 5.0
+      },
+      {
+        "trip_id": "TRP-0000382",
+        "route_id": "R-610",
+        "stop_id": "S-023",
+        "timestamp": "2026-11-25 07:22:35",
+        "latitude": 12.99663,
+        "longitude": 77.558651,
+        "passenger_count": 67,
+        "fare_amount": 63.26,
+        "delay_minutes": 19.5
+      },
+      {
+        "trip_id": "TRP-0000383",
+        "route_id": "R-500",
+        "stop_id": "S-029",
+        "timestamp": "2026-11-25 19:51:00",
+        "latitude": 12.971618,
+        "longitude": 77.711922,
+        "passenger_count": 34,
+        "fare_amount": 13.98,
+        "delay_minutes": 3.5
+      },
+      {
+        "trip_id": "TRP-0000385",
+        "route_id": "R-204",
+        "stop_id": "S-020",
+        "timestamp": "2026-11-25 20:47:35",
+        "latitude": 12.964387,
+        "longitude": 77.643893,
+        "passenger_count": 60,
+        "fare_amount": 39.17,
+        "delay_minutes": 15.3
+      },
+      {
+        "trip_id": "TRP-0000386",
+        "route_id": "R-500",
+        "stop_id": "S-023",
+        "timestamp": "2026-11-25 17:59:24",
+        "latitude": 12.960804,
+        "longitude": 77.786436,
+        "passenger_count": 68,
+        "fare_amount": 33.45,
+        "delay_minutes": 16.4
+      },
+      {
+        "trip_id": "TRP-0000389",
+        "route_id": "R-707",
+        "stop_id": "S-002",
+        "timestamp": "2026-11-25 12:35:16",
+        "latitude": 12.869405,
+        "longitude": 77.586719,
+        "passenger_count": 20,
+        "fare_amount": 10.42,
+        "delay_minutes": 5.6
+      },
+      {
+        "trip_id": "TRP-0000392",
+        "route_id": "R-402",
+        "stop_id": "S-022",
+        "timestamp": "2026-11-25 10:23:18",
+        "latitude": 12.891576,
+        "longitude": 77.661412,
+        "passenger_count": 58,
+        "fare_amount": 45.61,
+        "delay_minutes": 16.6
+      },
+      {
+        "trip_id": "TRP-0000394",
+        "route_id": "R-707",
+        "stop_id": "S-030",
+        "timestamp": "2026-11-25 19:07:24",
+        "latitude": 12.879527,
+        "longitude": 77.597918,
+        "passenger_count": 26,
+        "fare_amount": 78.35,
+        "delay_minutes": 23.4
+      },
+      {
+        "trip_id": "TRP-0000395",
+        "route_id": "R-808",
+        "stop_id": "S-016",
+        "timestamp": "2026-11-25 05:57:41",
+        "latitude": 12.987401,
+        "longitude": 77.651112,
+        "passenger_count": 10,
+        "fare_amount": 22.55,
+        "delay_minutes": 11.5
+      },
+      {
+        "trip_id": "TRP-0000399",
+        "route_id": "R-204",
+        "stop_id": "S-025",
+        "timestamp": "2026-11-25 18:02:44",
+        "latitude": 12.96306,
+        "longitude": 77.613116,
+        "passenger_count": 57,
+        "fare_amount": 17.96,
+        "delay_minutes": 22.5
+      },
+      {
+        "trip_id": "TRP-0000412",
+        "route_id": "R-101",
+        "stop_id": "S-022",
+        "timestamp": "2026-11-25 09:51:39",
+        "latitude": 12.986333,
+        "longitude": 77.615176,
+        "passenger_count": 33,
+        "fare_amount": 43.47,
+        "delay_minutes": 6.7
+      },
+      {
+        "trip_id": "TRP-0000413",
+        "route_id": "R-305",
+        "stop_id": "S-024",
+        "timestamp": "2026-11-25 18:22:02",
+        "latitude": 13.013306,
+        "longitude": 77.596011,
+        "passenger_count": 29,
+        "fare_amount": 29.83,
+        "delay_minutes": 8.1
+      },
+      {
+        "trip_id": "TRP-0000414",
+        "route_id": "R-610",
+        "stop_id": "S-013",
+        "timestamp": "2026-11-25 13:29:56",
+        "latitude": 12.961915,
+        "longitude": 77.591447,
+        "passenger_count": 24,
+        "fare_amount": 17.74,
+        "delay_minutes": 11.6
+      },
+      {
+        "trip_id": "TRP-0000415",
+        "route_id": "R-500",
+        "stop_id": "S-027",
+        "timestamp": "2026-11-25 18:37:34",
+        "latitude": 12.975413,
+        "longitude": 77.740033,
+        "passenger_count": 49,
+        "fare_amount": 37.4,
+        "delay_minutes": 19.0
+      },
+      {
+        "trip_id": "TRP-0000416",
+        "route_id": "R-500",
+        "stop_id": "S-013",
+        "timestamp": "2026-11-25 22:14:33",
+        "latitude": 12.962267,
+        "longitude": 77.775279,
+        "passenger_count": 26,
+        "fare_amount": 46.51,
+        "delay_minutes": 5.8
+      },
+      {
+        "trip_id": "TRP-0000417",
+        "route_id": "R-305",
+        "stop_id": "S-015",
+        "timestamp": "2026-11-25 08:04:32",
+        "latitude": 13.047278,
+        "longitude": 77.573921,
+        "passenger_count": 36,
+        "fare_amount": 21.8,
+        "delay_minutes": 17.7
+      },
+      {
+        "trip_id": "TRP-0000418",
+        "route_id": "R-402",
+        "stop_id": "S-014",
+        "timestamp": "2026-11-25 19:46:07",
+        "latitude": 12.912621,
+        "longitude": 77.639505,
+        "passenger_count": 38,
+        "fare_amount": 54.31,
+        "delay_minutes": 18.8
+      },
+      {
+        "trip_id": "TRP-0000419",
+        "route_id": "R-402",
+        "stop_id": "S-002",
+        "timestamp": "2026-11-25 07:37:10",
+        "latitude": 12.884878,
+        "longitude": 77.642211,
+        "passenger_count": 82,
+        "fare_amount": 52.92,
+        "delay_minutes": 3.5
+      },
+      {
+        "trip_id": "TRP-0000420",
+        "route_id": "R-305",
+        "stop_id": "S-017",
+        "timestamp": "2026-11-25 21:38:36",
+        "latitude": 13.04681,
+        "longitude": 77.627281,
+        "passenger_count": 22,
+        "fare_amount": 81.04,
+        "delay_minutes": 2.6
+      },
+      {
+        "trip_id": "TRP-0000422",
+        "route_id": "R-610",
+        "stop_id": "S-030",
+        "timestamp": "2026-11-25 12:37:04",
+        "latitude": 12.976585,
+        "longitude": 77.543837,
+        "passenger_count": 10,
+        "fare_amount": 11.24,
+        "delay_minutes": 6.3
+      },
+      {
+        "trip_id": "TRP-0000423",
+        "route_id": "R-707",
+        "stop_id": "S-027",
+        "timestamp": "2026-11-25 08:06:11",
+        "latitude": 12.89707,
+        "longitude": 77.58918,
+        "passenger_count": 27,
+        "fare_amount": 75.83,
+        "delay_minutes": 15.8
+      },
+      {
+        "trip_id": "TRP-0000424",
+        "route_id": "R-204",
+        "stop_id": "S-016",
+        "timestamp": "2026-11-25 17:57:38",
+        "latitude": 12.938343,
+        "longitude": 77.584596,
+        "passenger_count": 85,
+        "fare_amount": 68.12,
+        "delay_minutes": 18.9
+      },
+      {
+        "trip_id": "TRP-0000425",
+        "route_id": "R-610",
+        "stop_id": "S-028",
+        "timestamp": "2026-11-25 05:33:27",
+        "latitude": 12.976559,
+        "longitude": 77.577184,
+        "passenger_count": 28,
+        "fare_amount": 36.29,
+        "delay_minutes": 9.7
+      },
+      {
+        "trip_id": "TRP-0000428",
+        "route_id": "R-610",
+        "stop_id": "S-004",
+        "timestamp": "2026-11-25 08:41:37",
+        "latitude": 12.978491,
+        "longitude": 77.581398,
+        "passenger_count": 52,
+        "fare_amount": 52.35,
+        "delay_minutes": 17.9
+      },
+      {
+        "trip_id": "TRP-0000433",
+        "route_id": "R-101",
+        "stop_id": "S-025",
+        "timestamp": "2026-11-25 19:40:31",
+        "latitude": 12.966718,
+        "longitude": 77.570737,
+        "passenger_count": 67,
+        "fare_amount": 79.81,
+        "delay_minutes": 15.5
+      },
+      {
+        "trip_id": "TRP-0000437",
+        "route_id": "R-204",
+        "stop_id": "S-018",
+        "timestamp": "2026-11-25 06:18:21",
+        "latitude": 12.970961,
+        "longitude": 77.648735,
+        "passenger_count": 20,
+        "fare_amount": 75.71,
+        "delay_minutes": 9.8
+      },
+      {
+        "trip_id": "TRP-0000439",
+        "route_id": "R-808",
+        "stop_id": "S-004",
+        "timestamp": "2026-11-25 09:24:40",
+        "latitude": 13.035092,
+        "longitude": 77.627631,
+        "passenger_count": 69,
+        "fare_amount": 27.24,
+        "delay_minutes": 10.2
+      },
+      {
+        "trip_id": "TRP-0000445",
+        "route_id": "R-808",
+        "stop_id": "S-018",
+        "timestamp": "2026-11-25 04:22:25",
+        "latitude": 13.040832,
+        "longitude": 77.672072,
+        "passenger_count": 33,
+        "fare_amount": 83.24,
+        "delay_minutes": 8.4
+      },
+      {
+        "trip_id": "TRP-0000450",
+        "route_id": "R-610",
+        "stop_id": "S-026",
+        "timestamp": "2026-11-25 13:16:35",
+        "latitude": 13.02688,
+        "longitude": 77.516817,
+        "passenger_count": 10,
+        "fare_amount": 61.79,
+        "delay_minutes": 0.7
+      },
+      {
+        "trip_id": "TRP-0000451",
+        "route_id": "R-808",
+        "stop_id": "S-027",
+        "timestamp": "2026-11-25 17:28:47",
+        "latitude": 12.998773,
+        "longitude": 77.638877,
+        "passenger_count": 60,
+        "fare_amount": 51.81,
+        "delay_minutes": 23.1
+      },
+      {
+        "trip_id": "TRP-0000453",
+        "route_id": "R-610",
+        "stop_id": "S-022",
+        "timestamp": "2026-11-25 14:49:47",
+        "latitude": 12.993954,
+        "longitude": 77.519273,
+        "passenger_count": 22,
+        "fare_amount": 44.78,
+        "delay_minutes": 11.5
+      },
+      {
+        "trip_id": "TRP-0000454",
+        "route_id": "R-610",
+        "stop_id": "S-014",
+        "timestamp": "2026-11-25 17:36:25",
+        "latitude": 13.026112,
+        "longitude": 77.518708,
+        "passenger_count": 35,
+        "fare_amount": 35.77,
+        "delay_minutes": 10.2
+      },
+      {
+        "trip_id": "TRP-0000456",
+        "route_id": "R-305",
+        "stop_id": "S-006",
+        "timestamp": "2026-11-25 19:08:46",
+        "latitude": 13.01457,
+        "longitude": 77.577132,
+        "passenger_count": 72,
+        "fare_amount": 62.55,
+        "delay_minutes": 4.1
+      },
+      {
+        "trip_id": "TRP-0000457",
+        "route_id": "R-204",
+        "stop_id": "S-004",
+        "timestamp": "2026-11-25 06:56:30",
+        "latitude": 12.939075,
+        "longitude": 77.586609,
+        "passenger_count": 29,
+        "fare_amount": 49.3,
+        "delay_minutes": 12.0
+      },
+      {
+        "trip_id": "TRP-0000461",
+        "route_id": "R-808",
+        "stop_id": "S-021",
+        "timestamp": "2026-11-25 18:56:36",
+        "latitude": 13.006798,
+        "longitude": 77.661183,
+        "passenger_count": 59,
+        "fare_amount": 33.22,
+        "delay_minutes": 11.0
+      },
+      {
+        "trip_id": "TRP-0000462",
+        "route_id": "R-204",
+        "stop_id": "S-015",
+        "timestamp": "2026-11-25 09:26:16",
+        "latitude": 12.907657,
+        "longitude": 77.585344,
+        "passenger_count": 58,
+        "fare_amount": 71.15,
+        "delay_minutes": 24.0
+      },
+      {
+        "trip_id": "TRP-0000463",
+        "route_id": "R-808",
+        "stop_id": "S-018",
+        "timestamp": "2026-11-25 01:59:31",
+        "latitude": 13.047757,
+        "longitude": 77.648165,
+        "passenger_count": 4,
+        "fare_amount": 67.44,
+        "delay_minutes": 9.6
+      },
+      {
+        "trip_id": "TRP-0000466",
+        "route_id": "R-707",
+        "stop_id": "S-007",
+        "timestamp": "2026-11-25 19:11:08",
+        "latitude": 12.882168,
+        "longitude": 77.590951,
+        "passenger_count": 64,
+        "fare_amount": 43.96,
+        "delay_minutes": 20.2
+      },
+      {
+        "trip_id": "TRP-0000467",
+        "route_id": "R-610",
+        "stop_id": "S-001",
+        "timestamp": "2026-11-25 08:34:01",
+        "latitude": 12.973075,
+        "longitude": 77.521182,
+        "passenger_count": 42,
+        "fare_amount": 19.38,
+        "delay_minutes": 13.4
+      },
+      {
+        "trip_id": "TRP-0000471",
+        "route_id": "R-610",
+        "stop_id": "S-006",
+        "timestamp": "2026-11-25 17:02:47",
+        "latitude": 13.033194,
+        "longitude": 77.554674,
+        "passenger_count": 41,
+        "fare_amount": 46.09,
+        "delay_minutes": 9.8
+      },
+      {
+        "trip_id": "TRP-0000473",
+        "route_id": "R-402",
+        "stop_id": "S-001",
+        "timestamp": "2026-11-25 22:37:50",
+        "latitude": 12.92936,
+        "longitude": 77.656273,
+        "passenger_count": 13,
+        "fare_amount": 37.85,
+        "delay_minutes": 1.1
+      },
+      {
+        "trip_id": "TRP-0000479",
+        "route_id": "R-610",
+        "stop_id": "S-024",
+        "timestamp": "2026-11-25 06:34:52",
+        "latitude": 12.989199,
+        "longitude": 77.554926,
+        "passenger_count": 35,
+        "fare_amount": 67.43,
+        "delay_minutes": 1.8
+      },
+      {
+        "trip_id": "TRP-0000481",
+        "route_id": "R-808",
+        "stop_id": "S-007",
+        "timestamp": "2026-11-25 07:36:41",
+        "latitude": 13.038904,
+        "longitude": 77.662634,
+        "passenger_count": 58,
+        "fare_amount": 56.8,
+        "delay_minutes": 17.3
+      },
+      {
+        "trip_id": "TRP-0000484",
+        "route_id": "R-707",
+        "stop_id": "S-027",
+        "timestamp": "2026-11-25 10:45:03",
+        "latitude": 12.924891,
+        "longitude": 77.561265,
+        "passenger_count": 27,
+        "fare_amount": 65.07,
+        "delay_minutes": 23.7
+      },
+      {
+        "trip_id": "TRP-0000488",
+        "route_id": "R-610",
+        "stop_id": "S-022",
+        "timestamp": "2026-11-25 13:42:27",
+        "latitude": 13.028826,
+        "longitude": 77.526345,
+        "passenger_count": 15,
+        "fare_amount": 51.25,
+        "delay_minutes": 6.1
+      },
+      {
+        "trip_id": "TRP-0000491",
+        "route_id": "R-707",
+        "stop_id": "S-001",
+        "timestamp": "2026-11-25 18:18:38",
+        "latitude": 12.860304,
+        "longitude": 77.550807,
+        "passenger_count": 81,
+        "fare_amount": 32.64,
+        "delay_minutes": 9.8
+      },
+      {
+        "trip_id": "TRP-0000492",
+        "route_id": "R-610",
+        "stop_id": "S-001",
+        "timestamp": "2026-11-25 18:44:52",
+        "latitude": 12.980277,
+        "longitude": 77.557293,
+        "passenger_count": 60,
+        "fare_amount": 52.8,
+        "delay_minutes": 16.9
+      },
+      {
+        "trip_id": "TRP-0000496",
+        "route_id": "R-402",
+        "stop_id": "S-024",
+        "timestamp": "2026-11-25 17:38:59",
+        "latitude": 12.875015,
+        "longitude": 77.663393,
+        "passenger_count": 49,
+        "fare_amount": 14.06,
+        "delay_minutes": 15.6
+      },
+      {
+        "trip_id": "TRP-0000498",
+        "route_id": "R-204",
+        "stop_id": "S-008",
+        "timestamp": "2026-11-25 12:50:25",
+        "latitude": 12.907041,
+        "longitude": 77.611393,
+        "passenger_count": 34,
+        "fare_amount": 52.86,
+        "delay_minutes": 0.6
+      },
+      {
+        "trip_id": "TRP-0000507",
+        "route_id": "R-204",
+        "stop_id": "S-006",
+        "timestamp": "2026-11-25 08:29:35",
+        "latitude": 12.969308,
+        "longitude": 77.586219,
+        "passenger_count": 40,
+        "fare_amount": 79.17,
+        "delay_minutes": 9.9
+      },
+      {
+        "trip_id": "TRP-0000508",
+        "route_id": "R-305",
+        "stop_id": "S-001",
+        "timestamp": "2026-11-25 10:22:22",
+        "latitude": 13.045818,
+        "longitude": 77.575896,
+        "passenger_count": 57,
+        "fare_amount": 30.69,
+        "delay_minutes": 3.6
+      },
+      {
+        "trip_id": "TRP-0000509",
+        "route_id": "R-707",
+        "stop_id": "S-029",
+        "timestamp": "2026-11-25 23:01:35",
+        "latitude": 12.934929,
+        "longitude": 77.558047,
+        "passenger_count": 25,
+        "fare_amount": 77.29,
+        "delay_minutes": 7.9
+      },
+      {
+        "trip_id": "TRP-0000516",
+        "route_id": "R-305",
+        "stop_id": "S-028",
+        "timestamp": "2026-11-25 11:30:08",
+        "latitude": 13.008903,
+        "longitude": 77.575102,
+        "passenger_count": 30,
+        "fare_amount": 67.34,
+        "delay_minutes": 0.2
+      },
+      {
+        "trip_id": "TRP-0000518",
+        "route_id": "R-808",
+        "stop_id": "S-029",
+        "timestamp": "2026-11-25 09:25:49",
+        "latitude": 12.975346,
+        "longitude": 77.668827,
+        "passenger_count": 49,
+        "fare_amount": 64.02,
+        "delay_minutes": 12.2
+      },
+      {
+        "trip_id": "TRP-0000520",
+        "route_id": "R-707",
+        "stop_id": "S-017",
+        "timestamp": "2026-11-25 18:03:12",
+        "latitude": 12.882294,
+        "longitude": 77.571843,
+        "passenger_count": 44,
+        "fare_amount": 68.03,
+        "delay_minutes": 9.4
+      }
+    ],
+    "quarantine": [
+      {
+        "raw_record": "TRP-0000076,R-707,S-015,2026/99/99,12.861611,77.563048,43,62.72,13.8",
+        "trip_id": "TRP-0000076",
+        "route_id": "R-707",
+        "stop_id": "S-015",
+        "timestamp": "2026/99/99",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0000100,R-101,S-010,2026-11-25 19:02:37,12.960789",
+        "trip_id": "TRP-0000100",
+        "route_id": "R-101",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 5)"
+      },
+      {
+        "raw_record": "TRP-0000124,R-204,S-024,,12.931492,77.597093,23,64.12,9.3",
+        "trip_id": "TRP-0000124",
+        "route_id": "R-204",
+        "stop_id": "S-024",
+        "timestamp": "",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0000125,R-305,S-006,2026-11-25 18:03:43,13.002327,77.592449,N/A,46.42,13.5",
+        "trip_id": "TRP-0000125",
+        "route_id": "R-305",
+        "stop_id": "S-006",
+        "timestamp": "2026-11-25 18:03:43",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0000130,R-402,S-014,2026-11-25 16:33:05",
+        "trip_id": "TRP-0000130",
+        "route_id": "R-402",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 4)"
+      },
+      {
+        "raw_record": "TRP-0000165,R-808,S-006,,13.036841,77.687405,45,60.09,20.4",
+        "trip_id": "TRP-0000165",
+        "route_id": "R-808",
+        "stop_id": "S-006",
+        "timestamp": "",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0000179,R-707,S-005,2026-11-25 20:46:23,12.920109,77.569275,50,13.84,unknown",
+        "trip_id": "TRP-0000179",
+        "route_id": "R-707",
+        "stop_id": "S-005",
+        "timestamp": "2026-11-25 20:46:23",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0000211,R-500,S-015,2026-11-25 17:34:27",
+        "trip_id": "TRP-0000211",
+        "route_id": "R-500",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 4)"
+      },
+      {
+        "raw_record": "TRP-0000226,R-101,S-014,,12.937037,77.566682,38,47.93,11.7",
+        "trip_id": "TRP-0000226",
+        "route_id": "R-101",
+        "stop_id": "S-014",
+        "timestamp": "",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0000230,R-204,S-013,not-a-date,12.899689,77.585256,14,16.2,10.1",
+        "trip_id": "TRP-0000230",
+        "route_id": "R-204",
+        "stop_id": "S-013",
+        "timestamp": "not-a-date",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0000237,R-500,S-015,2026-11-25 10:17:06",
+        "trip_id": "TRP-0000237",
+        "route_id": "R-500",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 4)"
+      },
+      {
+        "raw_record": "TRP-0000238,R-610,S-028,,12.989224,77.519776,39,77.89,11.7",
+        "trip_id": "TRP-0000238",
+        "route_id": "R-610",
+        "stop_id": "S-028",
+        "timestamp": "",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0000261,R-500,S-025,2026-11-25 15:23:34,12.995609",
+        "trip_id": "TRP-0000261",
+        "route_id": "R-500",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 5)"
+      },
+      {
+        "raw_record": "TRP-0000296,R-305,S-004,2026-11-25 08:29:20,13.028321,77.599874,N/A,25.57,10.0",
+        "trip_id": "TRP-0000296",
+        "route_id": "R-305",
+        "stop_id": "S-004",
+        "timestamp": "2026-11-25 08:29:20",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0000299,R-305,S-004,2026/99/99,13.074405,77.567457,29,37.92,7.6",
+        "trip_id": "TRP-0000299",
+        "route_id": "R-305",
+        "stop_id": "S-004",
+        "timestamp": "2026/99/99",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0000323,R-500,S-027,2026-11-25 17:38:30,12.945774,77.711959,unknown,57.86,27.4",
+        "trip_id": "TRP-0000323",
+        "route_id": "R-500",
+        "stop_id": "S-027",
+        "timestamp": "2026-11-25 17:38:30",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0000338,R-402,S-012,2026-11-25 13:28:11,12.950942,77.639167,39,36.23,N/A",
+        "trip_id": "TRP-0000338",
+        "route_id": "R-402",
+        "stop_id": "S-012",
+        "timestamp": "2026-11-25 13:28:11",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0000353,R-402,S-008,2026-11-25 18:22:19,12.884414,77.631884",
+        "trip_id": "TRP-0000353",
+        "route_id": "R-402",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 6)"
+      },
+      {
+        "raw_record": "TRP-0000410,R-101,S-027,not-a-date,12.978803,77.627104,39,29.55,10.7",
+        "trip_id": "TRP-0000410",
+        "route_id": "R-101",
+        "stop_id": "S-027",
+        "timestamp": "not-a-date",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0000432,R-305,S-016,2026-11-25 20:27:05,13.000926,77.574742,30,55.68,unknown",
+        "trip_id": "TRP-0000432",
+        "route_id": "R-305",
+        "stop_id": "S-016",
+        "timestamp": "2026-11-25 20:27:05",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0000468,R-305,S-001,2026-11-25 13:21:26,13.020726,77.620957,err,44.78,9.5",
+        "trip_id": "TRP-0000468",
+        "route_id": "R-305",
+        "stop_id": "S-001",
+        "timestamp": "2026-11-25 13:21:26",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0000513,R-305,S-011,,12.998159,77.582495,51,82.09,9.9",
+        "trip_id": "TRP-0000513",
+        "route_id": "R-305",
+        "stop_id": "S-011",
+        "timestamp": "",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0000579,R-101,S-014,2026/99/99,12.967275,77.572153,43,28.89,2.9",
+        "trip_id": "TRP-0000579",
+        "route_id": "R-101",
+        "stop_id": "S-014",
+        "timestamp": "2026/99/99",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0000650,R-808,S-004,2026-11-25 20:02:04,12.996132",
+        "trip_id": "TRP-0000650",
+        "route_id": "R-808",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 5)"
+      },
+      {
+        "raw_record": "TRP-0000683,R-500,S-016,,12.939582,77.774435,46,72.43,21.2",
+        "trip_id": "TRP-0000683",
+        "route_id": "R-500",
+        "stop_id": "S-016",
+        "timestamp": "",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0000725,R-402,S-004,,12.942821,77.617938,66,20.89,8.3",
+        "trip_id": "TRP-0000725",
+        "route_id": "R-402",
+        "stop_id": "S-004",
+        "timestamp": "",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0000748,R-610,S-009,2026-11-25 17:22:07,12.962019,77.565077,32",
+        "trip_id": "TRP-0000748",
+        "route_id": "R-610",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 7)"
+      },
+      {
+        "raw_record": "TRP-0000808,R-500,S-015,2026-11-25 14:14:37,12.933091,77.750881,25,,5.6",
+        "trip_id": "TRP-0000808",
+        "route_id": "R-500",
+        "stop_id": "S-015",
+        "timestamp": "2026-11-25 14:14:37",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0000830,R-305,S-010,2026-11-25 07:47:25,13.009276,77.610711,err,60.8,6.0",
+        "trip_id": "TRP-0000830",
+        "route_id": "R-305",
+        "stop_id": "S-010",
+        "timestamp": "2026-11-25 07:47:25",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0000887,R-402,S-022,2026-11-25 20:11:55,12.922028",
+        "trip_id": "TRP-0000887",
+        "route_id": "R-402",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 5)"
+      },
+      {
+        "raw_record": "TRP-0000897,R-305,S-011,2026-11-25 21:24:11,13.023414,77.616304,38,err,10.6",
+        "trip_id": "TRP-0000897",
+        "route_id": "R-305",
+        "stop_id": "S-011",
+        "timestamp": "2026-11-25 21:24:11",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0000914,R-101,S-005,,12.992991,77.57352,68,72.24,13.2",
+        "trip_id": "TRP-0000914",
+        "route_id": "R-101",
+        "stop_id": "S-005",
+        "timestamp": "",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0000918,R-707,S-014,2026/99/99,12.93741,77.557742,31,45.94,6.1",
+        "trip_id": "TRP-0000918",
+        "route_id": "R-707",
+        "stop_id": "S-014",
+        "timestamp": "2026/99/99",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0000949,R-610,S-018,2026-11-25 13:08:58,12.967013,77.585909",
+        "trip_id": "TRP-0000949",
+        "route_id": "R-610",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 6)"
+      },
+      {
+        "raw_record": "TRP-0000983,R-204,S-003,not-a-date,12.928102,77.624212,73,56.79,16.2",
+        "trip_id": "TRP-0000983",
+        "route_id": "R-204",
+        "stop_id": "S-003",
+        "timestamp": "not-a-date",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0000996,R-402,S-022,2026-11-25 12:56:20",
+        "trip_id": "TRP-0000996",
+        "route_id": "R-402",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 4)"
+      },
+      {
+        "raw_record": "TRP-0001008,R-808,S-010,2026-11-25 07:25:02,13.043666,77.683443,,35.3,2.4",
+        "trip_id": "TRP-0001008",
+        "route_id": "R-808",
+        "stop_id": "S-010",
+        "timestamp": "2026-11-25 07:25:02",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0001011,R-610,S-028,2026/99/99,12.971815,77.528293,82,70.92,23.2",
+        "trip_id": "TRP-0001011",
+        "route_id": "R-610",
+        "stop_id": "S-028",
+        "timestamp": "2026/99/99",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0001072,R-402,S-027,2026-11-25 06:03:08,12.909184,77.623808",
+        "trip_id": "TRP-0001072",
+        "route_id": "R-402",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 6)"
+      },
+      {
+        "raw_record": "TRP-0001133,R-305,S-017,,13.030808,77.634753,27,76.41,14.9",
+        "trip_id": "TRP-0001133",
+        "route_id": "R-305",
+        "stop_id": "S-017",
+        "timestamp": "",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0001176,R-610,S-022,2026-11-25 18:41:55,12.990558,77.577553,35,33.93,",
+        "trip_id": "TRP-0001176",
+        "route_id": "R-610",
+        "stop_id": "S-022",
+        "timestamp": "2026-11-25 18:41:55",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0001184,R-707,S-017,not-a-date,12.933195,77.599941,31,40.06,2.2",
+        "trip_id": "TRP-0001184",
+        "route_id": "R-707",
+        "stop_id": "S-017",
+        "timestamp": "not-a-date",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0001203,R-707,S-028,,12.889825,77.602643,20,76.25,6.4",
+        "trip_id": "TRP-0001203",
+        "route_id": "R-707",
+        "stop_id": "S-028",
+        "timestamp": "",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0001261,R-707,S-021,not-a-date,12.860146,77.59077,19,22.14,3.9",
+        "trip_id": "TRP-0001261",
+        "route_id": "R-707",
+        "stop_id": "S-021",
+        "timestamp": "not-a-date",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0001300,R-204,S-013,2026-11-25 16:43:24,12.959593,77.615003",
+        "trip_id": "TRP-0001300",
+        "route_id": "R-204",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 6)"
+      },
+      {
+        "raw_record": "TRP-0001309,R-610,S-030,2026-11-25 14:36:44,13.000754,77.544535,38",
+        "trip_id": "TRP-0001309",
+        "route_id": "R-610",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 7)"
+      },
+      {
+        "raw_record": "TRP-0001323,R-305,S-011,2026-11-25 19:16:58,13.009842,77.593963",
+        "trip_id": "TRP-0001323",
+        "route_id": "R-305",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 6)"
+      },
+      {
+        "raw_record": "TRP-0001355,R-402,S-006,not-a-date,12.887094,77.652024,62,32.25,12.7",
+        "trip_id": "TRP-0001355",
+        "route_id": "R-402",
+        "stop_id": "S-006",
+        "timestamp": "not-a-date",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0001357,R-808,S-012,2026-11-25 20:03:39",
+        "trip_id": "TRP-0001357",
+        "route_id": "R-808",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 4)"
+      },
+      {
+        "raw_record": "TRP-0001410,R-808,S-013,2026-11-25 18:15:38,13.05072,77.612747,,51.45,20.3",
+        "trip_id": "TRP-0001410",
+        "route_id": "R-808",
+        "stop_id": "S-013",
+        "timestamp": "2026-11-25 18:15:38",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0001427,R-204,S-023,2026-11-25 20:09:49,12.946512,77.614062,50,unknown,18.9",
+        "trip_id": "TRP-0001427",
+        "route_id": "R-204",
+        "stop_id": "S-023",
+        "timestamp": "2026-11-25 20:09:49",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0001435,R-707,S-027,,12.864324,77.604959,20,79.59,5.5",
+        "trip_id": "TRP-0001435",
+        "route_id": "R-707",
+        "stop_id": "S-027",
+        "timestamp": "",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0001437,R-610,S-025,2026-11-25 19:03:02,13.025974,77.535188,60",
+        "trip_id": "TRP-0001437",
+        "route_id": "R-610",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 7)"
+      },
+      {
+        "raw_record": "TRP-0001449,R-500,S-015,2026/99/99,12.964672,77.779581,36,27.18,10.1",
+        "trip_id": "TRP-0001449",
+        "route_id": "R-500",
+        "stop_id": "S-015",
+        "timestamp": "2026/99/99",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0001476,R-204,S-026,2026/99/99,12.929483,77.656227,84,82.75,23.0",
+        "trip_id": "TRP-0001476",
+        "route_id": "R-204",
+        "stop_id": "S-026",
+        "timestamp": "2026/99/99",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0001483,R-500,S-025,,12.94894,77.748428,51,19.2,18.8",
+        "trip_id": "TRP-0001483",
+        "route_id": "R-500",
+        "stop_id": "S-025",
+        "timestamp": "",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0001494,R-500,S-018,2026-11-25 19:34:26,12.931107,77.779384,71,69.6,N/A",
+        "trip_id": "TRP-0001494",
+        "route_id": "R-500",
+        "stop_id": "S-018",
+        "timestamp": "2026-11-25 19:34:26",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0001501,R-204,S-006,2026-11-25 07:10:33,12.960417,77.627285,unknown,84.33,21.7",
+        "trip_id": "TRP-0001501",
+        "route_id": "R-204",
+        "stop_id": "S-006",
+        "timestamp": "2026-11-25 07:10:33",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0001507,R-101,S-010,2026-11-25 17:08:44,12.952263,77.584966",
+        "trip_id": "TRP-0001507",
+        "route_id": "R-101",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 6)"
+      },
+      {
+        "raw_record": "TRP-0001549,R-204,S-011,2026-11-25 08:47:51,12.946163,77.590985,69",
+        "trip_id": "TRP-0001549",
+        "route_id": "R-204",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 7)"
+      },
+      {
+        "raw_record": "TRP-0001558,R-500,S-026,2026/99/99,12.961134,77.776692,11,76.77,11.0",
+        "trip_id": "TRP-0001558",
+        "route_id": "R-500",
+        "stop_id": "S-026",
+        "timestamp": "2026/99/99",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0001590,R-500,S-001,2026-11-25 18:56:19",
+        "trip_id": "TRP-0001590",
+        "route_id": "R-500",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 4)"
+      },
+      {
+        "raw_record": "TRP-0001635,R-707,S-012,not-a-date,12.900515,77.616501,85,73.76,10.4",
+        "trip_id": "TRP-0001635",
+        "route_id": "R-707",
+        "stop_id": "S-012",
+        "timestamp": "not-a-date",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0001665,R-610,S-008,2026-11-25 17:38:29,13.01898,77.585853,err,18.44,14.7",
+        "trip_id": "TRP-0001665",
+        "route_id": "R-610",
+        "stop_id": "S-008",
+        "timestamp": "2026-11-25 17:38:29",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0001666,R-204,S-005,2026-11-25 19:25:46,12.958447,77.653538",
+        "trip_id": "TRP-0001666",
+        "route_id": "R-204",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 6)"
+      },
+      {
+        "raw_record": "TRP-0001670,R-610,S-027,,13.016437,77.584883,80,17.02,22.3",
+        "trip_id": "TRP-0001670",
+        "route_id": "R-610",
+        "stop_id": "S-027",
+        "timestamp": "",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0001692,R-204,S-011,2026/99/99,12.910839,77.587896,53,17.62,3.4",
+        "trip_id": "TRP-0001692",
+        "route_id": "R-204",
+        "stop_id": "S-011",
+        "timestamp": "2026/99/99",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0001713,R-305,S-017,2026/99/99,13.043034,77.620317,63,60.28,16.6",
+        "trip_id": "TRP-0001713",
+        "route_id": "R-305",
+        "stop_id": "S-017",
+        "timestamp": "2026/99/99",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0001733,R-707,S-022,2026-11-25 18:14:53,12.906681,77.600217,,70.56,7.4",
+        "trip_id": "TRP-0001733",
+        "route_id": "R-707",
+        "stop_id": "S-022",
+        "timestamp": "2026-11-25 18:14:53",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0001766,R-808,S-023,2026-11-25 11:00:35,12.978689",
+        "trip_id": "TRP-0001766",
+        "route_id": "R-808",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 5)"
+      },
+      {
+        "raw_record": "TRP-0001802,R-808,S-025,2026-11-25 14:24:06,13.020082,77.664934,13,34.64,",
+        "trip_id": "TRP-0001802",
+        "route_id": "R-808",
+        "stop_id": "S-025",
+        "timestamp": "2026-11-25 14:24:06",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0001819,R-101,S-021,not-a-date,12.985741,77.583094,25,57.79,26.9",
+        "trip_id": "TRP-0001819",
+        "route_id": "R-101",
+        "stop_id": "S-021",
+        "timestamp": "not-a-date",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0001836,R-707,S-011,2026/99/99,12.89067,77.540231,77,14.31,20.6",
+        "trip_id": "TRP-0001836",
+        "route_id": "R-707",
+        "stop_id": "S-011",
+        "timestamp": "2026/99/99",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0001839,R-808,S-010,2026-11-25 11:38:02,13.040848,77.62273",
+        "trip_id": "TRP-0001839",
+        "route_id": "R-808",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 6)"
+      },
+      {
+        "raw_record": "TRP-0001866,R-305,S-016,2026-11-25 19:11:46",
+        "trip_id": "TRP-0001866",
+        "route_id": "R-305",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 4)"
+      },
+      {
+        "raw_record": "TRP-0001910,R-101,S-010,2026-11-25 09:27:54",
+        "trip_id": "TRP-0001910",
+        "route_id": "R-101",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 4)"
+      },
+      {
+        "raw_record": "TRP-0001932,R-204,S-017,2026/99/99,12.914056,77.612232,39,41.19,11.0",
+        "trip_id": "TRP-0001932",
+        "route_id": "R-204",
+        "stop_id": "S-017",
+        "timestamp": "2026/99/99",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0001935,R-305,S-006,2026-11-25 07:31:24,13.055675,77.576982,60,err,6.3",
+        "trip_id": "TRP-0001935",
+        "route_id": "R-305",
+        "stop_id": "S-006",
+        "timestamp": "2026-11-25 07:31:24",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0001947,R-101,S-009,2026-11-25 16:54:54",
+        "trip_id": "TRP-0001947",
+        "route_id": "R-101",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 4)"
+      },
+      {
+        "raw_record": "TRP-0001958,R-610,S-026,2026/99/99,13.000557,77.531795,70,10.14,11.2",
+        "trip_id": "TRP-0001958",
+        "route_id": "R-610",
+        "stop_id": "S-026",
+        "timestamp": "2026/99/99",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0001967,R-610,S-019,,13.00966,77.556281,23,36.25,6.0",
+        "trip_id": "TRP-0001967",
+        "route_id": "R-610",
+        "stop_id": "S-019",
+        "timestamp": "",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0002038,R-204,S-012,2026-11-25 08:52:40,12.965068,77.662046,36,err,12.3",
+        "trip_id": "TRP-0002038",
+        "route_id": "R-204",
+        "stop_id": "S-012",
+        "timestamp": "2026-11-25 08:52:40",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0002066,R-101,S-019,2026-11-25 21:54:05,12.962359,77.614837,,71.53,1.7",
+        "trip_id": "TRP-0002066",
+        "route_id": "R-101",
+        "stop_id": "S-019",
+        "timestamp": "2026-11-25 21:54:05",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0002080,R-101,S-003,not-a-date,12.945662,77.633289,33,52.58,27.7",
+        "trip_id": "TRP-0002080",
+        "route_id": "R-101",
+        "stop_id": "S-003",
+        "timestamp": "not-a-date",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0002081,R-305,S-001,2026-11-25 17:16:34,13.053026,77.557922",
+        "trip_id": "TRP-0002081",
+        "route_id": "R-305",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 6)"
+      },
+      {
+        "raw_record": "TRP-0002100,R-707,S-029,,12.913699,77.589347,7,64.13,3.1",
+        "trip_id": "TRP-0002100",
+        "route_id": "R-707",
+        "stop_id": "S-029",
+        "timestamp": "",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0002114,R-707,S-020,2026-11-25 19:04:52,12.860238,77.608652,27",
+        "trip_id": "TRP-0002114",
+        "route_id": "R-707",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 7)"
+      },
+      {
+        "raw_record": "TRP-0002147,R-204,S-019,2026-11-25 21:54:10,12.942802,77.597772,N/A,77.81,9.3",
+        "trip_id": "TRP-0002147",
+        "route_id": "R-204",
+        "stop_id": "S-019",
+        "timestamp": "2026-11-25 21:54:10",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0002155,R-707,S-006,2026-11-25 16:55:17,12.910273",
+        "trip_id": "TRP-0002155",
+        "route_id": "R-707",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 5)"
+      },
+      {
+        "raw_record": "TRP-0002211,R-402,S-015,2026-11-25 18:07:30,12.878452,77.649126,err,40.92,9.8",
+        "trip_id": "TRP-0002211",
+        "route_id": "R-402",
+        "stop_id": "S-015",
+        "timestamp": "2026-11-25 18:07:30",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0002212,R-204,S-015,2026-11-25 08:09:33,12.908448,77.66017,60,unknown,24.6",
+        "trip_id": "TRP-0002212",
+        "route_id": "R-204",
+        "stop_id": "S-015",
+        "timestamp": "2026-11-25 08:09:33",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0002226,R-500,S-006,2026-11-25 16:24:11,12.943063,77.742758,12",
+        "trip_id": "TRP-0002226",
+        "route_id": "R-500",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 7)"
+      },
+      {
+        "raw_record": "TRP-0002271,R-204,S-023,2026-11-25 15:24:22,12.94554,77.626851,22,,10.1",
+        "trip_id": "TRP-0002271",
+        "route_id": "R-204",
+        "stop_id": "S-023",
+        "timestamp": "2026-11-25 15:24:22",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0002312,R-707,S-017,2026-11-25 12:33:50,12.923744,77.604669,12",
+        "trip_id": "TRP-0002312",
+        "route_id": "R-707",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 7)"
+      },
+      {
+        "raw_record": "TRP-0002330,R-204,S-015,2026-11-25 15:09:18,12.957515,77.655408,27,71.63,N/A",
+        "trip_id": "TRP-0002330",
+        "route_id": "R-204",
+        "stop_id": "S-015",
+        "timestamp": "2026-11-25 15:09:18",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0002348,R-500,S-029,2026-11-25 13:03:41,13.00338,77.718092,err,80.22,11.7",
+        "trip_id": "TRP-0002348",
+        "route_id": "R-500",
+        "stop_id": "S-029",
+        "timestamp": "2026-11-25 13:03:41",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0002481,R-707,S-025,2026/99/99,12.892431,77.579375,63,80.85,21.2",
+        "trip_id": "TRP-0002481",
+        "route_id": "R-707",
+        "stop_id": "S-025",
+        "timestamp": "2026/99/99",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0002495,R-610,S-010,,13.021167,77.555448,7,50.57,0.6",
+        "trip_id": "TRP-0002495",
+        "route_id": "R-610",
+        "stop_id": "S-010",
+        "timestamp": "",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0002519,R-610,S-016,2026-11-25 19:37:07,12.964809,77.588575,27",
+        "trip_id": "TRP-0002519",
+        "route_id": "R-610",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 7)"
+      },
+      {
+        "raw_record": "TRP-0002584,R-707,S-005,2026-11-25 17:07:43,12.93389,77.588397,49",
+        "trip_id": "TRP-0002584",
+        "route_id": "R-707",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 7)"
+      },
+      {
+        "raw_record": "TRP-0002593,R-402,S-027,2026-11-25 15:08:28,12.887902,77.605077,N/A,17.51,2.9",
+        "trip_id": "TRP-0002593",
+        "route_id": "R-402",
+        "stop_id": "S-027",
+        "timestamp": "2026-11-25 15:08:28",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0002652,R-707,S-019,not-a-date,12.908698,77.612655,9,11.97,9.1",
+        "trip_id": "TRP-0002652",
+        "route_id": "R-707",
+        "stop_id": "S-019",
+        "timestamp": "not-a-date",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0002700,R-101,S-014,2026-11-25 22:58:44,12.991457",
+        "trip_id": "TRP-0002700",
+        "route_id": "R-101",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 5)"
+      },
+      {
+        "raw_record": "TRP-0002770,R-610,S-003,,12.973206,77.59031,68,35.36,3.5",
+        "trip_id": "TRP-0002770",
+        "route_id": "R-610",
+        "stop_id": "S-003",
+        "timestamp": "",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0002862,R-808,S-014,2026-11-25 21:20:02,12.995133,77.614379,39,59.46,",
+        "trip_id": "TRP-0002862",
+        "route_id": "R-808",
+        "stop_id": "S-014",
+        "timestamp": "2026-11-25 21:20:02",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0002895,R-610,S-030,2026-11-25 06:45:14,12.970726,77.563894,32,,8.0",
+        "trip_id": "TRP-0002895",
+        "route_id": "R-610",
+        "stop_id": "S-030",
+        "timestamp": "2026-11-25 06:45:14",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0002963,R-808,S-009,2026/99/99,12.97359,77.682678,26,70.18,6.4",
+        "trip_id": "TRP-0002963",
+        "route_id": "R-808",
+        "stop_id": "S-009",
+        "timestamp": "2026/99/99",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0002975,R-101,S-016,2026-11-25 09:37:18,12.980838,77.633017,79,unknown,20.9",
+        "trip_id": "TRP-0002975",
+        "route_id": "R-101",
+        "stop_id": "S-016",
+        "timestamp": "2026-11-25 09:37:18",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0003010,R-101,S-011,2026-11-25 08:31:04,12.983238,77.62992,27,35.1,N/A",
+        "trip_id": "TRP-0003010",
+        "route_id": "R-101",
+        "stop_id": "S-011",
+        "timestamp": "2026-11-25 08:31:04",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0003072,R-500,S-017,not-a-date,12.952698,77.715845,39,56.82,26.5",
+        "trip_id": "TRP-0003072",
+        "route_id": "R-500",
+        "stop_id": "S-017",
+        "timestamp": "not-a-date",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0003077,R-402,S-027,2026-11-25 18:43:54,12.893458,77.65908,30,N/A,21.2",
+        "trip_id": "TRP-0003077",
+        "route_id": "R-402",
+        "stop_id": "S-027",
+        "timestamp": "2026-11-25 18:43:54",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0003079,R-101,S-012,2026-11-25 18:42:10,12.959887,77.600334,62,unknown,20.4",
+        "trip_id": "TRP-0003079",
+        "route_id": "R-101",
+        "stop_id": "S-012",
+        "timestamp": "2026-11-25 18:42:10",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0003099,R-610,S-017,2026-11-25 19:50:01,13.0046,77.582332,err,30.58,3.3",
+        "trip_id": "TRP-0003099",
+        "route_id": "R-610",
+        "stop_id": "S-017",
+        "timestamp": "2026-11-25 19:50:01",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0003117,R-707,S-022,2026-11-25 20:23:02,12.902488",
+        "trip_id": "TRP-0003117",
+        "route_id": "R-707",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 5)"
+      },
+      {
+        "raw_record": "TRP-0003131,R-204,S-014,,12.927306,77.604866,70,58.72,27.2",
+        "trip_id": "TRP-0003131",
+        "route_id": "R-204",
+        "stop_id": "S-014",
+        "timestamp": "",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0003174,R-402,S-016,2026/99/99,12.947323,77.662893,67,59.64,18.6",
+        "trip_id": "TRP-0003174",
+        "route_id": "R-402",
+        "stop_id": "S-016",
+        "timestamp": "2026/99/99",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0003198,R-204,S-022,2026-11-25 18:55:42,12.952036",
+        "trip_id": "TRP-0003198",
+        "route_id": "R-204",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 5)"
+      },
+      {
+        "raw_record": "TRP-0003276,R-101,S-006,2026-11-25 17:27:02,12.970235,77.597266,68,unknown,10.5",
+        "trip_id": "TRP-0003276",
+        "route_id": "R-101",
+        "stop_id": "S-006",
+        "timestamp": "2026-11-25 17:27:02",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0003320,R-402,S-018,not-a-date,12.887665,77.653591,8,51.97,7.4",
+        "trip_id": "TRP-0003320",
+        "route_id": "R-402",
+        "stop_id": "S-018",
+        "timestamp": "not-a-date",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0003341,R-204,S-024,not-a-date,12.92429,77.594653,30,49.66,11.1",
+        "trip_id": "TRP-0003341",
+        "route_id": "R-204",
+        "stop_id": "S-024",
+        "timestamp": "not-a-date",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0003441,R-808,S-002,2026/99/99,12.977014,77.660753,55,49.97,18.7",
+        "trip_id": "TRP-0003441",
+        "route_id": "R-808",
+        "stop_id": "S-002",
+        "timestamp": "2026/99/99",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0003485,R-101,S-029,not-a-date,12.944173,77.583437,76,83.33,21.0",
+        "trip_id": "TRP-0003485",
+        "route_id": "R-101",
+        "stop_id": "S-029",
+        "timestamp": "not-a-date",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0003645,R-204,S-015,2026-11-25 10:56:36,12.916398,77.66383",
+        "trip_id": "TRP-0003645",
+        "route_id": "R-204",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 6)"
+      },
+      {
+        "raw_record": "TRP-0003655,R-500,S-015,2026-11-25 06:37:00",
+        "trip_id": "TRP-0003655",
+        "route_id": "R-500",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 4)"
+      },
+      {
+        "raw_record": "TRP-0003659,R-204,S-010,2026-11-25 06:53:17,12.906113,77.615881,34",
+        "trip_id": "TRP-0003659",
+        "route_id": "R-204",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 7)"
+      },
+      {
+        "raw_record": "TRP-0003667,R-305,S-028,2026-11-25 09:37:18,13.000671,77.584923,75,err,8.1",
+        "trip_id": "TRP-0003667",
+        "route_id": "R-305",
+        "stop_id": "S-028",
+        "timestamp": "2026-11-25 09:37:18",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0003711,R-707,S-008,2026-11-25 13:43:41,12.860358,77.581933,err,26.97,4.7",
+        "trip_id": "TRP-0003711",
+        "route_id": "R-707",
+        "stop_id": "S-008",
+        "timestamp": "2026-11-25 13:43:41",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0003738,R-101,S-012,2026-11-25 11:54:20,12.970831,77.57756",
+        "trip_id": "TRP-0003738",
+        "route_id": "R-101",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 6)"
+      },
+      {
+        "raw_record": "TRP-0003806,R-808,S-009,2026-11-25 09:30:36,13.02727,77.65544,69,15.38,N/A",
+        "trip_id": "TRP-0003806",
+        "route_id": "R-808",
+        "stop_id": "S-009",
+        "timestamp": "2026-11-25 09:30:36",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0003830,R-101,S-024,2026/99/99,12.967163,77.633948,35,21.92,4.9",
+        "trip_id": "TRP-0003830",
+        "route_id": "R-101",
+        "stop_id": "S-024",
+        "timestamp": "2026/99/99",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0003835,R-707,S-023,2026-11-25 19:29:07,12.90366,77.555603,50,err,18.5",
+        "trip_id": "TRP-0003835",
+        "route_id": "R-707",
+        "stop_id": "S-023",
+        "timestamp": "2026-11-25 19:29:07",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0003894,R-204,S-023,not-a-date,12.909033,77.660728,25,82.09,0.6",
+        "trip_id": "TRP-0003894",
+        "route_id": "R-204",
+        "stop_id": "S-023",
+        "timestamp": "not-a-date",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0003897,R-101,S-026,2026-11-25 04:47:16,12.945832,77.61996,unknown,54.71,4.7",
+        "trip_id": "TRP-0003897",
+        "route_id": "R-101",
+        "stop_id": "S-026",
+        "timestamp": "2026-11-25 04:47:16",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0003942,R-808,S-011,2026/99/99,13.025505,77.677868,18,19.51,2.2",
+        "trip_id": "TRP-0003942",
+        "route_id": "R-808",
+        "stop_id": "S-011",
+        "timestamp": "2026/99/99",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0003978,R-204,S-029,2026-11-25 11:26:34,12.968082,77.592712,5,N/A,7.5",
+        "trip_id": "TRP-0003978",
+        "route_id": "R-204",
+        "stop_id": "S-029",
+        "timestamp": "2026-11-25 11:26:34",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0003999,R-707,S-004,2026-11-25 20:45:49,12.875511,77.548584,err,54.77,10.9",
+        "trip_id": "TRP-0003999",
+        "route_id": "R-707",
+        "stop_id": "S-004",
+        "timestamp": "2026-11-25 20:45:49",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0004081,R-707,S-023,2026/99/99,12.885591,77.599485,26,54.62,14.7",
+        "trip_id": "TRP-0004081",
+        "route_id": "R-707",
+        "stop_id": "S-023",
+        "timestamp": "2026/99/99",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0004095,R-101,S-002,2026-11-25 20:02:01,12.955031,77.587588,79,36.91,err",
+        "trip_id": "TRP-0004095",
+        "route_id": "R-101",
+        "stop_id": "S-002",
+        "timestamp": "2026-11-25 20:02:01",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0004098,R-305,S-022,2026-11-25 20:50:52,13.026525,77.571151",
+        "trip_id": "TRP-0004098",
+        "route_id": "R-305",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 6)"
+      },
+      {
+        "raw_record": "TRP-0004163,R-500,S-008,2026/99/99,12.942133,77.784451,33,39.36,8.8",
+        "trip_id": "TRP-0004163",
+        "route_id": "R-500",
+        "stop_id": "S-008",
+        "timestamp": "2026/99/99",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0004184,R-610,S-030,2026-11-25 13:19:30,12.97498,77.556369,,50.65,2.2",
+        "trip_id": "TRP-0004184",
+        "route_id": "R-610",
+        "stop_id": "S-030",
+        "timestamp": "2026-11-25 13:19:30",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0004211,R-305,S-004,2026-11-25 08:42:32,13.050819,77.590789",
+        "trip_id": "TRP-0004211",
+        "route_id": "R-305",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 6)"
+      },
+      {
+        "raw_record": "TRP-0004228,R-204,S-014,2026-11-25 11:53:42",
+        "trip_id": "TRP-0004228",
+        "route_id": "R-204",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 4)"
+      },
+      {
+        "raw_record": "TRP-0004233,R-101,S-014,not-a-date,13.011116,77.627252,41,28.39,23.6",
+        "trip_id": "TRP-0004233",
+        "route_id": "R-101",
+        "stop_id": "S-014",
+        "timestamp": "not-a-date",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0004243,R-808,S-018,2026-11-25 09:11:39",
+        "trip_id": "TRP-0004243",
+        "route_id": "R-808",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 4)"
+      },
+      {
+        "raw_record": "TRP-0004272,R-305,S-012,2026-11-25 06:58:07",
+        "trip_id": "TRP-0004272",
+        "route_id": "R-305",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 4)"
+      },
+      {
+        "raw_record": "TRP-0004294,R-402,S-013,2026-11-25 19:51:01,12.876207,77.673416,63,unknown,13.2",
+        "trip_id": "TRP-0004294",
+        "route_id": "R-402",
+        "stop_id": "S-013",
+        "timestamp": "2026-11-25 19:51:01",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0004316,R-610,S-007,2026-11-25 19:40:28,13.017981,77.592056,38,,21.9",
+        "trip_id": "TRP-0004316",
+        "route_id": "R-610",
+        "stop_id": "S-007",
+        "timestamp": "2026-11-25 19:40:28",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0004332,R-500,S-008,2026-11-25 14:19:44,12.949055,77.771591,34,52.75,unknown",
+        "trip_id": "TRP-0004332",
+        "route_id": "R-500",
+        "stop_id": "S-008",
+        "timestamp": "2026-11-25 14:19:44",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0004336,R-500,S-006,not-a-date,12.969314,77.735077,59,51.36,24.7",
+        "trip_id": "TRP-0004336",
+        "route_id": "R-500",
+        "stop_id": "S-006",
+        "timestamp": "not-a-date",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0004356,R-500,S-028,2026-11-25 22:35:31,12.936227,77.71229",
+        "trip_id": "TRP-0004356",
+        "route_id": "R-500",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 6)"
+      },
+      {
+        "raw_record": "TRP-0004370,R-500,S-008,2026/99/99,12.976228,77.722319,54,76.21,24.9",
+        "trip_id": "TRP-0004370",
+        "route_id": "R-500",
+        "stop_id": "S-008",
+        "timestamp": "2026/99/99",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0004376,R-204,S-024,2026-11-25 03:00:54,12.934369,77.592624,33,unknown,4.2",
+        "trip_id": "TRP-0004376",
+        "route_id": "R-204",
+        "stop_id": "S-024",
+        "timestamp": "2026-11-25 03:00:54",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0004386,R-500,S-015,2026-11-25 11:57:10,12.931814,77.726298",
+        "trip_id": "TRP-0004386",
+        "route_id": "R-500",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 6)"
+      },
+      {
+        "raw_record": "TRP-0004398,R-402,S-008,2026-11-25 14:04:58,12.932178,77.661938,33,N/A,1.9",
+        "trip_id": "TRP-0004398",
+        "route_id": "R-402",
+        "stop_id": "S-008",
+        "timestamp": "2026-11-25 14:04:58",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0004475,R-402,S-025,2026-11-25 09:46:48",
+        "trip_id": "TRP-0004475",
+        "route_id": "R-402",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 4)"
+      },
+      {
+        "raw_record": "TRP-0004549,R-305,S-015,2026-11-25 18:39:42,13.009133,77.622716,63",
+        "trip_id": "TRP-0004549",
+        "route_id": "R-305",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 7)"
+      },
+      {
+        "raw_record": "TRP-0004554,R-500,S-003,,12.979977,77.722446,6,24.03,7.1",
+        "trip_id": "TRP-0004554",
+        "route_id": "R-500",
+        "stop_id": "S-003",
+        "timestamp": "",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0004577,R-707,S-015,2026-11-25 18:29:18,12.934267,77.555494",
+        "trip_id": "TRP-0004577",
+        "route_id": "R-707",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 6)"
+      },
+      {
+        "raw_record": "TRP-0004605,R-101,S-027,2026/99/99,12.99865,77.562658,19,38.64,2.9",
+        "trip_id": "TRP-0004605",
+        "route_id": "R-101",
+        "stop_id": "S-027",
+        "timestamp": "2026/99/99",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0004609,R-101,S-001,2026/99/99,12.973714,77.602888,59,59.45,6.2",
+        "trip_id": "TRP-0004609",
+        "route_id": "R-101",
+        "stop_id": "S-001",
+        "timestamp": "2026/99/99",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0004619,R-500,S-010,2026-11-25 06:19:21,13.003755,77.724742,13,28.87,N/A",
+        "trip_id": "TRP-0004619",
+        "route_id": "R-500",
+        "stop_id": "S-010",
+        "timestamp": "2026-11-25 06:19:21",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0004666,R-101,S-011,2026-11-25 19:03:43,12.980273,77.598472,N/A,41.21,18.2",
+        "trip_id": "TRP-0004666",
+        "route_id": "R-101",
+        "stop_id": "S-011",
+        "timestamp": "2026-11-25 19:03:43",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0004669,R-500,S-020,2026-11-25 20:13:26,12.969265,77.730982,25",
+        "trip_id": "TRP-0004669",
+        "route_id": "R-500",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 7)"
+      },
+      {
+        "raw_record": "TRP-0004675,R-101,S-007,2026-11-25 13:05:54,12.931771",
+        "trip_id": "TRP-0004675",
+        "route_id": "R-101",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 5)"
+      },
+      {
+        "raw_record": "TRP-0004694,R-101,S-026,,12.971295,77.588586,26,15.68,3.6",
+        "trip_id": "TRP-0004694",
+        "route_id": "R-101",
+        "stop_id": "S-026",
+        "timestamp": "",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0004721,R-707,S-014,,12.868623,77.553569,29,56.3,6.5",
+        "trip_id": "TRP-0004721",
+        "route_id": "R-707",
+        "stop_id": "S-014",
+        "timestamp": "",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0004727,R-610,S-029,2026-11-25 10:11:54,12.972659,77.518297,N/A,72.0,10.7",
+        "trip_id": "TRP-0004727",
+        "route_id": "R-610",
+        "stop_id": "S-029",
+        "timestamp": "2026-11-25 10:11:54",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0004749,R-610,S-029,2026-11-25 22:42:13,13.037402,77.546308,28,31.9,err",
+        "trip_id": "TRP-0004749",
+        "route_id": "R-610",
+        "stop_id": "S-029",
+        "timestamp": "2026-11-25 22:42:13",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0004762,R-101,S-002,2026/99/99,12.960225,77.612852,10,64.28,9.3",
+        "trip_id": "TRP-0004762",
+        "route_id": "R-101",
+        "stop_id": "S-002",
+        "timestamp": "2026/99/99",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0004786,R-808,S-004,2026-11-25 20:39:55,12.994614",
+        "trip_id": "TRP-0004786",
+        "route_id": "R-808",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 5)"
+      },
+      {
+        "raw_record": "TRP-0004787,R-305,S-029,not-a-date,13.060965,77.634843,71,31.15,5.3",
+        "trip_id": "TRP-0004787",
+        "route_id": "R-305",
+        "stop_id": "S-029",
+        "timestamp": "not-a-date",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0004797,R-305,S-024,,13.013421,77.62289,33,31.62,5.0",
+        "trip_id": "TRP-0004797",
+        "route_id": "R-305",
+        "stop_id": "S-024",
+        "timestamp": "",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0004819,R-305,S-014,,13.025114,77.60748,33,45.03,8.4",
+        "trip_id": "TRP-0004819",
+        "route_id": "R-305",
+        "stop_id": "S-014",
+        "timestamp": "",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0004839,R-500,S-001,2026-11-25 17:14:25,12.987654",
+        "trip_id": "TRP-0004839",
+        "route_id": "R-500",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 5)"
+      },
+      {
+        "raw_record": "TRP-0004863,R-707,S-027,2026-11-25 01:17:15,12.877121,77.594556,34",
+        "trip_id": "TRP-0004863",
+        "route_id": "R-707",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 7)"
+      },
+      {
+        "raw_record": "TRP-0004865,R-808,S-026,not-a-date,12.996206,77.610033,28,56.63,5.4",
+        "trip_id": "TRP-0004865",
+        "route_id": "R-808",
+        "stop_id": "S-026",
+        "timestamp": "not-a-date",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0004885,R-500,S-004,2026-11-25 18:04:31,12.93379,77.722135,err,20.44,17.3",
+        "trip_id": "TRP-0004885",
+        "route_id": "R-500",
+        "stop_id": "S-004",
+        "timestamp": "2026-11-25 18:04:31",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0004896,R-101,S-018,2026-11-25 19:59:03,12.94394,77.624209,83,50.63,",
+        "trip_id": "TRP-0004896",
+        "route_id": "R-101",
+        "stop_id": "S-018",
+        "timestamp": "2026-11-25 19:59:03",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0004906,R-808,S-001,2026-11-25 22:43:08,12.985605",
+        "trip_id": "TRP-0004906",
+        "route_id": "R-808",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 5)"
+      },
+      {
+        "raw_record": "TRP-0004908,R-402,S-021,2026-11-25 13:32:48,12.879506,77.680181,33,unknown,4.1",
+        "trip_id": "TRP-0004908",
+        "route_id": "R-402",
+        "stop_id": "S-021",
+        "timestamp": "2026-11-25 13:32:48",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0004916,R-707,S-028,2026-11-25 10:53:03,12.890705,77.587926,N/A,53.58,26.0",
+        "trip_id": "TRP-0004916",
+        "route_id": "R-707",
+        "stop_id": "S-028",
+        "timestamp": "2026-11-25 10:53:03",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0004954,R-305,S-009,2026-11-25 01:53:49,13.048314",
+        "trip_id": "TRP-0004954",
+        "route_id": "R-305",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 5)"
+      },
+      {
+        "raw_record": "TRP-0004956,R-204,S-008,2026/99/99,12.925358,77.658026,81,71.54,10.5",
+        "trip_id": "TRP-0004956",
+        "route_id": "R-204",
+        "stop_id": "S-008",
+        "timestamp": "2026/99/99",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0004971,R-204,S-026,2026/99/99,12.909708,77.594108,39,27.64,1.6",
+        "trip_id": "TRP-0004971",
+        "route_id": "R-204",
+        "stop_id": "S-026",
+        "timestamp": "2026/99/99",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0004975,R-808,S-008,not-a-date,12.982702,77.661835,25,59.32,19.0",
+        "trip_id": "TRP-0004975",
+        "route_id": "R-808",
+        "stop_id": "S-008",
+        "timestamp": "not-a-date",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0005009,R-808,S-003,not-a-date,13.032034,77.685969,56,12.1,14.0",
+        "trip_id": "TRP-0005009",
+        "route_id": "R-808",
+        "stop_id": "S-003",
+        "timestamp": "not-a-date",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0005016,R-707,S-019,not-a-date,12.906042,77.540415,49,78.69,13.3",
+        "trip_id": "TRP-0005016",
+        "route_id": "R-707",
+        "stop_id": "S-019",
+        "timestamp": "not-a-date",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0005030,R-500,S-026,2026-11-25 18:07:26,12.953624,77.789715,45,74.87,unknown",
+        "trip_id": "TRP-0005030",
+        "route_id": "R-500",
+        "stop_id": "S-026",
+        "timestamp": "2026-11-25 18:07:26",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0005040,R-610,S-024,2026-11-25 18:06:40",
+        "trip_id": "TRP-0005040",
+        "route_id": "R-610",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 4)"
+      },
+      {
+        "raw_record": "TRP-0005120,R-500,S-019,2026-11-25 11:05:39,13.001827,77.765828,24",
+        "trip_id": "TRP-0005120",
+        "route_id": "R-500",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 7)"
+      },
+      {
+        "raw_record": "TRP-0005138,R-808,S-007,2026-11-25 15:46:27,13.049341,77.6182",
+        "trip_id": "TRP-0005138",
+        "route_id": "R-808",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 6)"
+      },
+      {
+        "raw_record": "TRP-0005200,R-610,S-030,2026-11-25 07:27:15,12.983102,77.533088,29",
+        "trip_id": "TRP-0005200",
+        "route_id": "R-610",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 7)"
+      },
+      {
+        "raw_record": "TRP-0005208,R-808,S-030,2026-11-25 03:19:46,13.046963,77.632038,25",
+        "trip_id": "TRP-0005208",
+        "route_id": "R-808",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 7)"
+      },
+      {
+        "raw_record": "TRP-0005236,R-204,S-021,,12.911844,77.618317,44,23.97,25.6",
+        "trip_id": "TRP-0005236",
+        "route_id": "R-204",
+        "stop_id": "S-021",
+        "timestamp": "",
+        "rejection_reason": "SCHEMA_INVALID_TIMESTAMP"
+      },
+      {
+        "raw_record": "TRP-0005252,R-204,S-018,2026-11-25 05:17:03,12.947462,77.654324,11,33.77,N/A",
+        "trip_id": "TRP-0005252",
+        "route_id": "R-204",
+        "stop_id": "S-018",
+        "timestamp": "2026-11-25 05:17:03",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0005267,R-610,S-027,2026-11-25 11:21:12,13.026909,77.569759,31,err,2.5",
+        "trip_id": "TRP-0005267",
+        "route_id": "R-610",
+        "stop_id": "S-027",
+        "timestamp": "2026-11-25 11:21:12",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0005313,R-610,S-003,2026-11-25 17:12:40,12.961703,77.515106,,39.17,12.1",
+        "trip_id": "TRP-0005313",
+        "route_id": "R-610",
+        "stop_id": "S-003",
+        "timestamp": "2026-11-25 17:12:40",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      },
+      {
+        "raw_record": "TRP-0005425,R-101,S-016,2026-11-25 10:27:19,12.94915",
+        "trip_id": "TRP-0005425",
+        "route_id": "R-101",
+        "rejection_reason": "SCHEMA_COLUMN_MISMATCH (expected 9, got 5)"
+      },
+      {
+        "raw_record": "TRP-0005436,R-402,S-008,2026-11-25 06:53:43,12.925155,77.658915,N/A,71.84,7.1",
+        "trip_id": "TRP-0005436",
+        "route_id": "R-402",
+        "stop_id": "S-008",
+        "timestamp": "2026-11-25 06:53:43",
+        "rejection_reason": "SCHEMA_INVALID_NUMERIC_TYPE"
+      }
+    ]
+  }
+}
